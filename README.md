@@ -3,7 +3,7 @@
 An independent project on **Kiwi**, built with public information by Aditya Gupta, B.Tech, NSUT.
 It is not affiliated with or endorsed by Kiwi.
 
-**Live prototype:** {{LIVE_URL}}  |  **Deck:** [report/report.pdf](report/report.pdf)
+**Live prototype:** https://kiwi-replace-the-silent-kyc-in-revi.vercel.app  |  **Deck:** [report/report.pdf](report/report.pdf)
 
 > **Synthetic data.** The application funnel is generated to match public facts (three issuing banks, a stated
 > 7–10 working-day review, user reports of month-long waits). Findings show the method, not Kiwi's real numbers.
