@@ -36,7 +36,12 @@
     .hint { color: var(--text-2); font-size: 13px; margin: 6px 0 0; }
     fieldset { border: 0; padding: 0; margin: 0; }
     fieldset:disabled { opacity: .45; }
-    .mapper { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 16px; }
+    .controls { display: grid; gap: 16px; }
+    .panel-ai { background: var(--kiwi-tint); border-color: #c9d8cd; }
+    .panel-ai h2 { margin-bottom: 4px; }
+    .sub { color: var(--text-2); font-size: 13px; margin: 0 0 12px; }
+    .hint-strong { color: var(--warn); font-weight: 600; margin: 0 0 8px; }
+    .panel-ai select { background: var(--panel); }
     dl.facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 12px 0 0; font-size: 14px; }
     dl.facts dt { color: var(--text-2); } dl.facts dd { margin: 0; }
     meter { width: 100px; vertical-align: middle; }
@@ -101,6 +106,7 @@
     <button class="btn" id="about">About</button>
   </header>
   <main>
+    <div class="controls">
     <section class="panel" aria-labelledby="scenario-title">
       <h2 id="scenario-title">Applicant's situation</h2>
       <label for="bank">Issuing bank</label>
@@ -117,8 +123,13 @@
         <option value="approved">Approved</option>
       </select>
 
-      <fieldset id="mapper" class="mapper">
-        <h2>Bank's reason, mapped to one action</h2>
+    </section>
+
+    <section class="panel panel-ai" aria-labelledby="mapper-title">
+      <h2 id="mapper-title">Bank's reason, mapped to one action</h2>
+      <p class="sub">The AI part: a small model reads the bank's message and picks the one thing to tell the applicant.</p>
+      <p class="hint hint-strong" id="mapper-hint">Set the bank's answer above to On hold or Not approved to use this.</p>
+      <fieldset id="mapper">
         <label for="message">Bank's message (from the 40-case test set)</label>
         <select id="message"></select>
         <dl class="facts">
@@ -131,6 +142,7 @@
         <p class="hint" id="th-score"></p>
       </fieldset>
     </section>
+    </div>
 
     <section id="preview" aria-labelledby="phone-title">
       <div class="seg" role="group" aria-label="Screen version">
@@ -205,6 +217,7 @@
       $("days-out").textContent = `Day ${day}`;
       $("th-out").textContent = (+$("threshold").value).toFixed(2);
       $("mapper").disabled = !(answer === "hold" || answer === "rejected");
+      $("mapper-hint").hidden = !$("mapper").disabled;
 
       const m = mapped();
       $("m-action").textContent = m.c.model.replaceAll("_", " ");
