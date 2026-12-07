@@ -175,6 +175,10 @@ message mapped to a credit decline.
 - **The model is trained locally, not an LLM.** The build has no internet, and a small classifier with a
   fallback is easier to check. The prototype shows saved predictions for the 40 test messages, not free text.
 - **Threshold 0.5,** set before scoring. The prototype lets you move it.
+- **The prototype is styled like Kiwi's app, and labelled as a concept.** It sits in a Kiwi-style app frame
+  (Kiwi's green, the Sora typeface, rounded cards, pill buttons) so a reader sees the tracker where it would
+  live in the application flow. Kiwi's name appears as plain text, not their logo, and a ribbon on the screen
+  says it is a concept, not Kiwi's app, and not affiliated with Kiwi.
 - **Tableau view not built.** The product track doesn't need it; `tableau/dashboard_spec.md` describes the
   partnerships team's stuck-applications view for later.
 
