@@ -2,42 +2,229 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Replace the silent 'KYC in review' screen with a status tracker that says what happens next</title>
+  <title>Tell card applicants what happens next while the bank reviews them</title>
   <style>
     /* Product deck: 16:9 landscape slides, one point per slide. check.sh prints it to report/report.pdf. */
     @page { size: 13.333in 7.5in; margin: 0; }
     * { box-sizing: border-box; }
-    body { margin: 0; font: 20px/1.4 Helvetica, Arial, sans-serif; color: #1c1e21; }
+    :root { --text: #1d1f21; --text-2: #5c6066; --line: #dedfe0; --accent: #0d6b62; --warn: #8a5300; --warn-bg: #fdf1dc;
+            --you: #1f55c0; --you-bg: #e8eefb; --done: #1e7b3c; --bar: #9aa0a6; }
+    body { margin: 0; font: 20px/1.4 Helvetica, Arial, sans-serif; color: var(--text); }
     section { width: 13.333in; height: 7.5in; padding: 0.7in 0.8in; page-break-after: always; overflow: hidden;
               display: flex; flex-direction: column; gap: 0.25in; }
     section:last-child { page-break-after: auto; }
-    h1 { font-size: 40px; margin: 0; line-height: 1.15; }
-    h2 { font-size: 30px; margin: 0; line-height: 1.2; }   /* the slide's point, as a full sentence */
-    .sub { color: #65676b; font-size: 18px; }
+    h1 { font-size: 40px; margin: 0; line-height: 1.15; max-width: 10.5in; }
+    h2 { font-size: 30px; margin: 0; line-height: 1.2; max-width: 11in; }
+    p { margin: 0; }
+    .sub { color: var(--text-2); font-size: 18px; }
     .cols { display: flex; gap: 0.5in; flex: 1; min-height: 0; }
     .cols > * { flex: 1; min-width: 0; }
-    img { max-width: 100%; max-height: 4.6in; object-fit: contain; border: 1px solid #e4e6eb; border-radius: 8px; }
-    blockquote { margin: 0; padding-left: 16px; border-left: 3px solid #0866ff; color: #444; }
-    table { border-collapse: collapse; font-size: 17px; }
-    th, td { border-bottom: 1px solid #e4e6eb; padding: 6px 12px; text-align: left; }
-    footer { margin-top: auto; font-size: 13px; color: #65676b; }
+    img { max-width: 100%; max-height: 4.7in; object-fit: contain; object-position: left top; border: 1px solid var(--line); border-radius: 6px; }
+    blockquote { margin: 0 0 22px; padding-left: 16px; border-left: 3px solid var(--line); font-size: 22px; }
+    blockquote cite { display: block; font-style: normal; font-size: 15px; color: var(--text-2); margin-top: 6px; }
+    table { border-collapse: collapse; font-size: 19px; }
+    th, td { border-bottom: 1px solid var(--line); padding: 8px 14px; text-align: left; }
+    td.n, th.n { text-align: right; font-variant-numeric: tabular-nums; }
+    footer { margin-top: auto; font-size: 13px; color: var(--text-2); }
+    .bars { display: grid; grid-template-columns: 3.2in 1fr; gap: 14px 18px; align-items: center; max-width: 10in; }
+    .bar { height: 30px; background: var(--bar); display: flex; align-items: center; justify-content: flex-end; padding-right: 8px;
+           color: #fff; font-weight: 700; font-size: 17px; }
+    .bar.hi { background: var(--warn); }
+    .journey { display: flex; gap: 10px; }
+    .journey div { flex: 1; border: 1px solid var(--line); border-radius: 6px; padding: 12px; font-size: 16px; }
+    .journey div b { display: block; font-size: 17px; margin-bottom: 4px; }
+    .journey .hot { border: 2px solid var(--warn); background: var(--warn-bg); flex: 1.6; }
+    ol.why { margin: 0; padding-left: 28px; font-size: 21px; }
+    ol.why li { margin-bottom: 12px; }
+    ol.why small { color: var(--text-2); font-size: 15px; }
+    .phone { border: 1px solid #c9cbcd; border-radius: 26px; padding: 20px; height: 4.6in; font-size: 17px; }
+    .phone h4 { margin: 0 0 14px; font-size: 18px; }
+    .badge { display: inline-block; font-size: 14px; font-weight: 700; padding: 2px 10px; border-radius: 12px; background: #eeefef; }
+    .badge.you { background: var(--you-bg); color: var(--you); }
+    .steps { list-style: none; padding: 0; margin: 0 0 12px; }
+    .steps li { padding-left: 24px; position: relative; margin-bottom: 8px; color: var(--text-2); }
+    .steps li::before { content: ""; position: absolute; left: 2px; top: 6px; width: 10px; height: 10px; border-radius: 50%; border: 2px solid #b9bcbf; }
+    .steps li.d { color: var(--text); } .steps li.d::before { background: var(--done); border-color: var(--done); }
+    .steps li.n { color: var(--text); font-weight: 700; } .steps li.n::before { background: var(--text); border-color: var(--text); }
+    .box { border: 1px solid var(--line); border-radius: 8px; padding: 12px; margin-top: 10px; }
+    .btn { display: block; background: var(--accent); color: #fff; text-align: center; border-radius: 6px; padding: 8px; font-weight: 700; margin-top: 10px; }
+    .big { font-size: 54px; font-weight: 700; line-height: 1; }
+    .kpis { display: flex; gap: 0.6in; }
+    .kpis p.l { color: var(--text-2); font-size: 17px; margin-top: 6px; max-width: 3.4in; }
+    ul { margin: 0; padding-left: 24px; } li { margin-bottom: 10px; }
   </style>
 </head>
 <body>
-  <!-- 10–12 slides. Headline = the point. Few words, one real screen or one chart per slide. -->
   <section>
-    <h1>Replace the silent 'KYC in review' screen with a status tracker that says what happens next</h1>
-    <p class="sub">An independent product case study on Kiwi by Aditya Gupta, NSUT.</p>
-    <footer>Not affiliated with or endorsed by Kiwi.</footer>
+    <h1>Kiwi applicants wait on a silent screen. A status tracker can tell them what happens next.</h1>
+    <p class="sub">An independent product case study on Kiwi's card application flow, by Aditya Gupta, B.Tech, NSUT. December 2026.</p>
+    <p class="sub">Funnel numbers come from a synthetic dataset shaped to public facts. Review quotes and help-centre facts are real and cited.</p>
+    <footer>Not affiliated with or endorsed by Kiwi. No Kiwi branding or screenshots are used.</footer>
   </section>
-  <section><h2>REPLACE: the problem, in one sentence</h2></section>
-  <section><h2>REPLACE: who feels it</h2><!-- 2–3 real review quotes from RESEARCH.md, with sources --></section>
-  <section><h2>REPLACE: where it happens in the journey</h2><!-- real screens from report/screens/ --></section>
-  <section><h2>REPLACE: the root cause</h2><!-- the why chain, with evidence --></section>
-  <section><h2>REPLACE: the fix</h2><!-- one feature to add, change or remove; before and after --></section>
-  <section><h2>REPLACE: try the prototype</h2><!-- screenshot + live link --></section>
-  <section><h2>REPLACE: how we know it worked</h2><!-- success metric, guardrail, A/B plan, sizing from the code --></section>
-  <section><h2>REPLACE: risks and trade-offs</h2></section>
-  <section><h2>REPLACE: what I'd do next</h2><!-- and how I used AI, and how I checked it --></section>
+
+  <section>
+    <h2>43.8% of applications sit in bank review for more than 7 days, behind a screen that only says "KYC in review"</h2>
+    <p class="sub">Share of applications whose bank review took more than 7 days, by issuing bank (synthetic sample of 6,000)</p>
+    <div class="bars">
+      <span>Punjab National Bank</span><div class="bar hi" style="width:62.0%">62.0%</div>
+      <span>AU Small Finance Bank</span><div class="bar" style="width:43.6%">43.6%</div>
+      <span>YES Bank</span><div class="bar" style="width:34.1%">34.1%</div>
+      <span><b>All banks</b></span><div class="bar" style="width:43.8%">43.8%</div>
+    </div>
+    <p class="sub">Kiwi's help centre says approval "usually takes 7 to 10 working days after Video KYC ... can take longer".</p>
+    <footer>Source: sql/queries.sql, stuck_in_review. Help centre: gokiwi.in/helpcenter/cardapplication/4c2/</footer>
+  </section>
+
+  <section>
+    <h2>Applicants can't tell a normal wait from a stuck one, so they give up or write angry reviews</h2>
+    <div>
+      <blockquote>"I have been waiting for the approval from last 1 month, but till date its showing your KYC is in review."
+        <cite>App Store review, apptail.io/app/kiwi-rupay-credit-card-on-upi-iiSm/india</cite></blockquote>
+      <blockquote>"Even after having 730+ cibil couldn't get credit card. Simply time waste"
+        <cite>Google Play review, 29 Apr 2026, appbrain.com/app/kiwi-rupay-upi-credit-card/in.gokiwi.kiwitpap</cite></blockquote>
+      <blockquote>"It's been 14 days since my kiwi card is under process"
+        <cite>Post title, r/CreditCardsIndia</cite></blockquote>
+    </div>
+    <footer>KYC and onboarding friction is about 4 of the ~20 recent reviews readable on AppBrain and AppTail (RESEARCH.md).</footer>
+  </section>
+
+  <section>
+    <h2>The longest step in the journey is the one that tells the applicant the least</h2>
+    <div class="journey">
+      <div><b>1. Sign up</b>Phone and OTP</div>
+      <div><b>2. PAN</b>Must match exactly</div>
+      <div><b>3. Form</b>About 30 min</div>
+      <div><b>4. Video KYC</b>5–15 min with an agent</div>
+      <div class="hot"><b>5. Bank review</b>One status: "KYC in review". 7–10 working days stated; users report 14 days to a month.</div>
+      <div><b>6. Decision</b>Card, rejection, or a WhatsApp nudge to "review the details"</div>
+      <div><b>7. Activate</b>First payment of ₹100</div>
+    </div>
+    <p class="sub">Kiwi's help centre says the home-screen status is all the tracking there is. A hold reaches the user as a WhatsApp message that says to open the app, without saying what is wrong.</p>
+    <footer>research/teardown.md, rebuilt from Kiwi's help centre, a public application guide and user reports. Step times are estimates.</footer>
+  </section>
+
+  <section>
+    <h2>Root cause: the app passes on the bank's silence instead of translating the bank's state</h2>
+    <ol class="why">
+      <li>Applicants contact support or give up mid-wait.<br><small>Slow support is the top complaint theme, ~6 of ~20 reviews (RESEARCH.md). In the sample, contacts per applicant double after day 7 (0.19 to 0.40).</small></li>
+      <li>Why? They can't tell if a wait is normal.<br><small>The only tracking is one home-screen status (help centre, "How do I track my application?").</small></li>
+      <li>Why? The wait depends on which of three partner banks reviews them, and each moves at its own speed.<br><small>Median review: YES Bank 6, AU 7, PNB 9 days in the sample.</small></li>
+      <li>Why? When a bank holds an application, its reason arrives as a code or free text in that bank's own style, and the app shows a generic "review the details".<br><small>Kiwi WhatsApp template; a PNB agent cancelled a card over a first-name-only profile (RESEARCH.md).</small></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>The fix: a tracker that shows the stage, the usual wait at your bank, and the one thing to fix</h2>
+    <div class="cols">
+      <div>
+        <p class="sub" style="margin-bottom:10px">Today (rebuilt from public reports)</p>
+        <div class="phone" style="text-align:center;padding-top:1.4in">
+          <p><b>Your KYC is in review</b></p>
+          <p class="sub" style="margin-top:8px">We'll let you know once the bank decides.</p>
+        </div>
+      </div>
+      <div>
+        <p class="sub" style="margin-bottom:10px">With the tracker, during the wait</p>
+        <div class="phone">
+          <h4>Application status</h4>
+          <ul class="steps"><li class="d">Details submitted</li><li class="d">Video KYC done</li><li class="n">Bank review by Punjab National Bank</li><li>Card issued</li></ul>
+          <div class="box"><span class="badge">With the bank</span><p style="margin-top:8px"><b>Day 12 of a usual 9–17 days</b></p><p class="sub">Nothing to do now. We'll message you on WhatsApp when the bank answers.</p></div>
+        </div>
+      </div>
+      <div>
+        <p class="sub" style="margin-bottom:10px">With the tracker, when the bank holds it</p>
+        <div class="phone">
+          <h4>Application status</h4>
+          <ul class="steps"><li class="d">Details submitted</li><li class="d">Video KYC done</li><li class="n">Bank review by Punjab National Bank</li><li>Card issued</li></ul>
+          <div class="box"><span class="badge you">Waiting on you</span><p style="margin-top:8px"><b>Your name doesn't match your PAN</b></p><span class="btn">Edit your name</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>A small model maps three banks' messages to one action, and says so when it is unsure</h2>
+    <div class="cols">
+      <table>
+        <tr><th>40 hand-written bank messages</th><th class="n">Exact match</th></tr>
+        <tr><td>Keyword rules (baseline)</td><td class="n">75.0%</td></tr>
+        <tr><td>TF-IDF + logistic regression</td><td class="n">90.0%</td></tr>
+        <tr><td colspan="2" style="padding-top:22px"><b>In the app, at confidence 0.5</b></td></tr>
+        <tr><td>Right action shown</td><td class="n">33</td></tr>
+        <tr><td>Fallback line shown ("Get help")</td><td class="n">5</td></tr>
+        <tr><td>Wrong action shown</td><td class="n">2</td></tr>
+      </table>
+      <div>
+        <p>Five actions: edit your name, upload the document again, start video KYC again, a credit decline (no action), or other.</p>
+        <p style="margin-top:16px">Rules break when keywords collide: "Video KYC done but credit score below cutoff" reads as a video problem.</p>
+        <p style="margin-top:16px">A hold never shows "declined", even when the model says so. That blocks one of the 2 wrong cases ("card already issued, duplicate").</p>
+      </div>
+    </div>
+    <footer>reason_mapper.py, data/reason_testset.csv. Training data is synthetic, in three bank styles.</footer>
+  </section>
+
+  <section>
+    <h2>Try it: move the wait past the bank's usual range, or put the application on hold</h2>
+    <div class="cols">
+      <div style="flex:0 0 2.8in;height:4.6in;overflow:hidden;border:1px solid var(--line);border-radius:6px">
+        <img src="screens/prototype.png" alt="The prototype on a phone-width screen: the status tracker during bank review" style="width:100%;max-height:none;border:0">
+      </div>
+      <ul>
+        <li><b>Today vs With tracker:</b> the same applicant, before and after.</li>
+        <li><b>Days since video KYC past the bank's 90th percentile:</b> the badge turns amber, "Taking longer than usual", with Get help.</li>
+        <li><b>Bank's answer: On hold:</b> the bank's message becomes one problem and one button, such as Edit your name.</li>
+        <li><b>Confidence threshold:</b> recounts right, fallback and wrong on the 40 test messages.</li>
+      </ul>
+    </div>
+    <footer>Live link in the README. Inputs recompute the screen: bank, days since video KYC, the bank's answer and message, and the confidence threshold.</footer>
+  </section>
+
+  <section>
+    <h2>Support contacts per applicant double once the wait passes a week</h2>
+    <p class="sub">Support contacts per application, by days the bank took to answer (synthetic sample)</p>
+    <div class="bars">
+      <span>0–7 days (2,926 applications)</span><div class="bar" style="width:15.2%">0.19</div>
+      <span>8–14 days (1,780)</span><div class="bar" style="width:32%">0.40</div>
+      <span>15–30 days (485)</span><div class="bar hi" style="width:72.8%">0.91</div>
+      <span>Over 30 days (16)</span><div class="bar hi" style="width:100%">1.25</div>
+    </div>
+    <p class="sub">Per 1,000 applications: 287.7 contacts. If the tracker answers 30% of them (assumed) at 8 minutes each (assumed), that is 86.3 contacts and 11.5 support hours.</p>
+    <footer>sql/queries.sql, support_by_wait; analysis.py. The link between wait and contacts is built into the synthetic data, so this slide shows the method, not a finding about Kiwi.</footer>
+  </section>
+
+  <section>
+    <h2>Success is more applicants with an active card within 14 days, with no rise in drop-offs</h2>
+    <div class="kpis">
+      <div><p class="big">35.5%</p><p class="l">Activated within 14 days of applying today (primary metric, sample baseline)</p></div>
+      <div><p class="big">17.9</p><p class="l">Extra active cards per 1,000 applications if holds get fixed 70% of the time instead of 45.1% (70% assumed)</p></div>
+      <div><p class="big">9,092</p><p class="l">Applicants per arm to detect a 2-point lift (5% significance, 80% power)</p></div>
+    </div>
+    <ul>
+      <li><b>A/B:</b> half of new applicants who finish video KYC see the tracker. Run until both arms reach 9,092, then wait 14 days for activations.</li>
+      <li><b>Guardrails:</b> applications abandoned mid-KYC do not rise by more than 1 point; no copy promises an approval or a date.</li>
+      <li><b>Decision:</b> ship to all if 14-day activation rises significantly and guardrails hold; also track "where is my application?" contacts.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Risks: a wrong reason misleads, and a real reason can send people to support or to rivals</h2>
+    <ul>
+      <li><b>Trade-off.</b> Showing a real rejection reason may push some rejected applicants to support or to another card, instead of quietly drifting away. I'd still show it: silence is what the reviews complain about.</li>
+      <li><b>Wrong mapping.</b> 2 of 40 test messages got a wrong action. Fallback below 0.5 confidence, and a hold never shows "declined".</li>
+      <li><b>"Usual wait" reads as a promise.</b> Copy says "usually" and uses each bank's real 90th percentile, updated weekly.</li>
+      <li><b>Bank messages change.</b> New codes need new labels. Track the fallback rate per bank; a rise means retrain.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Next: ship the bank-review stage for one bank, with real messages labelled first</h2>
+    <ul>
+      <li><b>Smallest version:</b> the tracker for the bank-review stage only, starting with the slowest bank (PNB in this sample), copy reviewed by the bank-partnerships team.</li>
+      <li><b>Labels:</b> 200 real hold and rejection messages per bank, labelled by ops; run the mapper in shadow mode for two weeks before anyone sees its output.</li>
+      <li><b>For partnerships:</b> a weekly view of applications past each bank's 90th percentile, to chase with the bank.</li>
+      <li><b>How I used AI:</b> Claude wrote the generator, SQL, model and screens. I checked every number against the query output. My first test set scored 100% for both rules and model because I wrote it knowing the keywords; I added 10 harder messages, which is where the 75% vs 90% comes from.</li>
+    </ul>
+    <footer>Code, data and assumptions: README.md in the repo.</footer>
+  </section>
 </body>
 </html>

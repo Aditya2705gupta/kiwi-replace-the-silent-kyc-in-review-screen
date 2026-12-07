@@ -1,0 +1,601 @@
+bank,message,action
+YES Bank,BANK_REMARK: NM03 Surname missing in application,name_mismatch
+YES Bank,Remarks: NM01 Name mismatch PAN vs application. Case 18367,name_mismatch
+YES Bank,NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,NM03 Surname missing in application. Case 55973,name_mismatch
+YES Bank,NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,Reason - NM03 Surname missing in application Ref 93301,name_mismatch
+YES Bank,NM03 Surname missing in application Ref 26700,name_mismatch
+YES Bank,NM01 Name mismatch PAN vs application Ref 52915,name_mismatch
+YES Bank,Reason - NM01 Name mismatch PAN vs application. Case 65394,name_mismatch
+YES Bank,BANK_REMARK: NM01 Name mismatch PAN vs application (19825),name_mismatch
+YES Bank,NM03 Surname missing in application (60255),name_mismatch
+YES Bank,Status HOLD | NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,NM03 Surname missing in application (11306),name_mismatch
+YES Bank,NM02 - Applicant name not as per PAN Ref 17852,name_mismatch
+YES Bank,Status HOLD | NM03 Surname missing in application Ref 13667,name_mismatch
+YES Bank,NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,NM01 Name mismatch PAN vs application. Case 46109,name_mismatch
+YES Bank,BANK_REMARK: NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,BANK_REMARK: NM02 - Applicant name not as per PAN Ref 15335,name_mismatch
+YES Bank,Reason - NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,Reason - NM01 Name mismatch PAN vs application. Case 35144,name_mismatch
+YES Bank,NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,BANK_REMARK: NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,NM02 - Applicant name not as per PAN Ref 97759,name_mismatch
+YES Bank,NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,BANK_REMARK: NM03 Surname missing in application,name_mismatch
+YES Bank,Remarks: NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,NM03 Surname missing in application,name_mismatch
+YES Bank,Reason - NM03 Surname missing in application. Case 27464,name_mismatch
+YES Bank,Remarks: NM02 - Applicant name not as per PAN. Case 38723,name_mismatch
+YES Bank,BANK_REMARK: NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,Reason - NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,Status HOLD | NM03 Surname missing in application. Case 81588,name_mismatch
+YES Bank,Status HOLD | NM02 - Applicant name not as per PAN,name_mismatch
+YES Bank,Remarks: NM03 Surname missing in application Ref 63170,name_mismatch
+YES Bank,BANK_REMARK: NM03 Surname missing in application Ref 67550,name_mismatch
+YES Bank,Reason - NM01 Name mismatch PAN vs application,name_mismatch
+YES Bank,Remarks: NM03 Surname missing in application (84397),name_mismatch
+YES Bank,Reason - NM03 Surname missing in application (53306),name_mismatch
+YES Bank,NM03 Surname missing in application,name_mismatch
+YES Bank,Reason - DOC03 Address proof not legible Ref 43655,reupload_document
+YES Bank,Reason - DOC07 PAN image cropped Ref 90844,reupload_document
+YES Bank,DOC03 Address proof not legible (95481),reupload_document
+YES Bank,Reason - DOC07 PAN image cropped Ref 53106,reupload_document
+YES Bank,"Reason - DOC05 - Document unclear, re-upload required Ref 42826",reupload_document
+YES Bank,BANK_REMARK: DOC07 PAN image cropped,reupload_document
+YES Bank,DOC03 Address proof not legible (72166),reupload_document
+YES Bank,Remarks: DOC03 Address proof not legible (53235),reupload_document
+YES Bank,DOC07 PAN image cropped,reupload_document
+YES Bank,"DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,DOC07 PAN image cropped (63554),reupload_document
+YES Bank,DOC07 PAN image cropped,reupload_document
+YES Bank,Reason - DOC03 Address proof not legible. Case 80737,reupload_document
+YES Bank,BANK_REMARK: DOC03 Address proof not legible,reupload_document
+YES Bank,DOC07 PAN image cropped,reupload_document
+YES Bank,Remarks: DOC03 Address proof not legible (10428),reupload_document
+YES Bank,BANK_REMARK: DOC07 PAN image cropped Ref 46327,reupload_document
+YES Bank,Remarks: DOC07 PAN image cropped Ref 51408,reupload_document
+YES Bank,BANK_REMARK: DOC03 Address proof not legible,reupload_document
+YES Bank,"Status HOLD | DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,DOC07 PAN image cropped. Case 99167,reupload_document
+YES Bank,"DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,Remarks: DOC07 PAN image cropped Ref 99950,reupload_document
+YES Bank,DOC07 PAN image cropped (56347),reupload_document
+YES Bank,BANK_REMARK: DOC07 PAN image cropped,reupload_document
+YES Bank,"Remarks: DOC05 - Document unclear, re-upload required Ref 21600",reupload_document
+YES Bank,"Status HOLD | DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,DOC03 Address proof not legible,reupload_document
+YES Bank,Reason - DOC07 PAN image cropped. Case 95556,reupload_document
+YES Bank,"BANK_REMARK: DOC05 - Document unclear, re-upload required (49108)",reupload_document
+YES Bank,DOC07 PAN image cropped Ref 41452,reupload_document
+YES Bank,"Status HOLD | DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,Reason - DOC03 Address proof not legible Ref 52720,reupload_document
+YES Bank,"Reason - DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,"Reason - DOC05 - Document unclear, re-upload required",reupload_document
+YES Bank,"Reason - DOC05 - Document unclear, re-upload required. Case 19417",reupload_document
+YES Bank,DOC07 PAN image cropped (36321),reupload_document
+YES Bank,Status HOLD | DOC03 Address proof not legible (19455),reupload_document
+YES Bank,BANK_REMARK: DOC07 PAN image cropped. Case 15344,reupload_document
+YES Bank,Status HOLD | DOC03 Address proof not legible (69153),reupload_document
+YES Bank,VK11 VKYC incomplete - call dropped,redo_video_kyc
+YES Bank,Remarks: VK11 VKYC incomplete - call dropped,redo_video_kyc
+YES Bank,Remarks: VK14 Location not captured during VKYC. Case 38742,redo_video_kyc
+YES Bank,Remarks: VK11 VKYC incomplete - call dropped. Case 51115,redo_video_kyc
+YES Bank,BANK_REMARK: VK11 VKYC incomplete - call dropped Ref 97450,redo_video_kyc
+YES Bank,BANK_REMARK: VK11 VKYC incomplete - call dropped Ref 85314,redo_video_kyc
+YES Bank,VK12 - Liveness check failed,redo_video_kyc
+YES Bank,Status HOLD | VK12 - Liveness check failed (27609),redo_video_kyc
+YES Bank,Reason - VK11 VKYC incomplete - call dropped (91631),redo_video_kyc
+YES Bank,Reason - VK14 Location not captured during VKYC,redo_video_kyc
+YES Bank,Reason - VK14 Location not captured during VKYC,redo_video_kyc
+YES Bank,VK14 Location not captured during VKYC (59516),redo_video_kyc
+YES Bank,VK14 Location not captured during VKYC Ref 97309,redo_video_kyc
+YES Bank,Remarks: VK14 Location not captured during VKYC Ref 80175,redo_video_kyc
+YES Bank,BANK_REMARK: VK14 Location not captured during VKYC (15908),redo_video_kyc
+YES Bank,VK12 - Liveness check failed Ref 39269,redo_video_kyc
+YES Bank,Status HOLD | VK14 Location not captured during VKYC (63253),redo_video_kyc
+YES Bank,BANK_REMARK: VK14 Location not captured during VKYC (72719),redo_video_kyc
+YES Bank,VK14 Location not captured during VKYC,redo_video_kyc
+YES Bank,Reason - VK12 - Liveness check failed (60081),redo_video_kyc
+YES Bank,Status HOLD | VK11 VKYC incomplete - call dropped,redo_video_kyc
+YES Bank,BANK_REMARK: VK14 Location not captured during VKYC (38142),redo_video_kyc
+YES Bank,VK12 - Liveness check failed,redo_video_kyc
+YES Bank,Remarks: VK11 VKYC incomplete - call dropped (25305),redo_video_kyc
+YES Bank,VK11 VKYC incomplete - call dropped (67129),redo_video_kyc
+YES Bank,Reason - VK11 VKYC incomplete - call dropped (98090),redo_video_kyc
+YES Bank,Reason - VK12 - Liveness check failed,redo_video_kyc
+YES Bank,Remarks: VK11 VKYC incomplete - call dropped,redo_video_kyc
+YES Bank,VK14 Location not captured during VKYC Ref 32299,redo_video_kyc
+YES Bank,Reason - VK12 - Liveness check failed Ref 99943,redo_video_kyc
+YES Bank,Remarks: VK12 - Liveness check failed (10391),redo_video_kyc
+YES Bank,BANK_REMARK: VK14 Location not captured during VKYC (76347),redo_video_kyc
+YES Bank,Reason - VK14 Location not captured during VKYC Ref 76370,redo_video_kyc
+YES Bank,Reason - VK14 Location not captured during VKYC,redo_video_kyc
+YES Bank,Reason - VK11 VKYC incomplete - call dropped,redo_video_kyc
+YES Bank,VK14 Location not captured during VKYC,redo_video_kyc
+YES Bank,Remarks: VK12 - Liveness check failed,redo_video_kyc
+YES Bank,Reason - VK12 - Liveness check failed Ref 37553,redo_video_kyc
+YES Bank,BANK_REMARK: VK12 - Liveness check failed. Case 55392,redo_video_kyc
+YES Bank,Remarks: VK12 - Liveness check failed Ref 11853,redo_video_kyc
+YES Bank,Remarks: CR22 Declined as per internal credit policy (32067),credit_decline
+YES Bank,CR22 Declined as per internal credit policy Ref 99783,credit_decline
+YES Bank,Remarks: CR25 High existing obligations,credit_decline
+YES Bank,CR21 - Bureau score below policy (96527),credit_decline
+YES Bank,BANK_REMARK: CR25 High existing obligations (47727),credit_decline
+YES Bank,Status HOLD | CR21 - Bureau score below policy,credit_decline
+YES Bank,CR21 - Bureau score below policy,credit_decline
+YES Bank,CR25 High existing obligations Ref 67760,credit_decline
+YES Bank,CR22 Declined as per internal credit policy,credit_decline
+YES Bank,CR25 High existing obligations (98216),credit_decline
+YES Bank,CR22 Declined as per internal credit policy Ref 98372,credit_decline
+YES Bank,CR25 High existing obligations. Case 52724,credit_decline
+YES Bank,Reason - CR22 Declined as per internal credit policy,credit_decline
+YES Bank,Reason - CR25 High existing obligations. Case 22687,credit_decline
+YES Bank,Status HOLD | CR25 High existing obligations,credit_decline
+YES Bank,Reason - CR25 High existing obligations,credit_decline
+YES Bank,Remarks: CR21 - Bureau score below policy,credit_decline
+YES Bank,Remarks: CR22 Declined as per internal credit policy,credit_decline
+YES Bank,BANK_REMARK: CR25 High existing obligations (70546),credit_decline
+YES Bank,CR21 - Bureau score below policy (88456),credit_decline
+YES Bank,Status HOLD | CR22 Declined as per internal credit policy (39582),credit_decline
+YES Bank,Reason - CR22 Declined as per internal credit policy Ref 78428,credit_decline
+YES Bank,Status HOLD | CR25 High existing obligations,credit_decline
+YES Bank,Remarks: CR25 High existing obligations,credit_decline
+YES Bank,Remarks: CR25 High existing obligations. Case 52285,credit_decline
+YES Bank,Reason - CR22 Declined as per internal credit policy,credit_decline
+YES Bank,Status HOLD | CR25 High existing obligations Ref 18850,credit_decline
+YES Bank,Status HOLD | CR22 Declined as per internal credit policy. Case 32089,credit_decline
+YES Bank,CR21 - Bureau score below policy (18540),credit_decline
+YES Bank,Reason - CR25 High existing obligations Ref 28581,credit_decline
+YES Bank,CR22 Declined as per internal credit policy (26067),credit_decline
+YES Bank,Status HOLD | CR25 High existing obligations (17880),credit_decline
+YES Bank,Reason - CR25 High existing obligations (76209),credit_decline
+YES Bank,BANK_REMARK: CR21 - Bureau score below policy (28391),credit_decline
+YES Bank,CR21 - Bureau score below policy (43459),credit_decline
+YES Bank,BANK_REMARK: CR25 High existing obligations Ref 44028,credit_decline
+YES Bank,CR22 Declined as per internal credit policy,credit_decline
+YES Bank,BANK_REMARK: CR21 - Bureau score below policy Ref 82605,credit_decline
+YES Bank,BANK_REMARK: CR21 - Bureau score below policy. Case 63483,credit_decline
+YES Bank,Remarks: CR21 - Bureau score below policy. Case 21804,credit_decline
+YES Bank,OT99 - Referred for manual review,other
+YES Bank,Status HOLD | OT99 - Referred for manual review,other
+YES Bank,Reason - OT98 Duplicate application check,other
+YES Bank,OT98 Duplicate application check. Case 98582,other
+YES Bank,OT99 - Referred for manual review Ref 82955,other
+YES Bank,Reason - OT99 - Referred for manual review (59792),other
+YES Bank,Remarks: OT99 - Referred for manual review,other
+YES Bank,Status HOLD | OT98 Duplicate application check,other
+YES Bank,OT99 - Referred for manual review (99971),other
+YES Bank,Reason - OT99 - Referred for manual review Ref 76501,other
+YES Bank,Status HOLD | OT99 - Referred for manual review,other
+YES Bank,BANK_REMARK: OT99 - Referred for manual review,other
+YES Bank,Remarks: OT98 Duplicate application check,other
+YES Bank,OT98 Duplicate application check Ref 56743,other
+YES Bank,BANK_REMARK: OT99 - Referred for manual review,other
+YES Bank,Reason - OT99 - Referred for manual review (83280),other
+YES Bank,OT98 Duplicate application check,other
+YES Bank,BANK_REMARK: OT98 Duplicate application check,other
+YES Bank,OT99 - Referred for manual review Ref 18598,other
+YES Bank,OT98 Duplicate application check (22780),other
+YES Bank,OT99 - Referred for manual review Ref 18306,other
+YES Bank,BANK_REMARK: OT98 Duplicate application check,other
+YES Bank,OT99 - Referred for manual review. Case 41474,other
+YES Bank,Reason - OT99 - Referred for manual review (37108),other
+YES Bank,OT99 - Referred for manual review (15101),other
+YES Bank,BANK_REMARK: OT99 - Referred for manual review,other
+YES Bank,Reason - OT98 Duplicate application check Ref 70433,other
+YES Bank,Status HOLD | OT99 - Referred for manual review (58168),other
+YES Bank,BANK_REMARK: OT98 Duplicate application check Ref 94337,other
+YES Bank,OT99 - Referred for manual review. Case 87371,other
+YES Bank,Remarks: OT98 Duplicate application check,other
+YES Bank,OT98 Duplicate application check Ref 89826,other
+YES Bank,BANK_REMARK: OT98 Duplicate application check,other
+YES Bank,Status HOLD | OT98 Duplicate application check Ref 86598,other
+YES Bank,BANK_REMARK: OT98 Duplicate application check,other
+YES Bank,OT99 - Referred for manual review. Case 77178,other
+YES Bank,BANK_REMARK: OT98 Duplicate application check Ref 57319,other
+YES Bank,BANK_REMARK: OT99 - Referred for manual review,other
+YES Bank,Remarks: OT98 Duplicate application check. Case 43505,other
+YES Bank,OT99 - Referred for manual review. Case 54711,other
+Punjab National Bank,Remarks: CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,BANK_REMARK: NAME AS PER PAN DIFFERS,name_mismatch
+Punjab National Bank,Remarks: NAME AS PER PAN DIFFERS. Case 66515,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,NAME AS PER PAN DIFFERS,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN (71521),name_mismatch
+Punjab National Bank,BANK_REMARK: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE. Case 17093,name_mismatch
+Punjab National Bank,ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,Remarks: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,Reason - ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,Reason - NAME AS PER PAN DIFFERS. Case 37952,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,Reason - ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,Reason - ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE. Case 65412,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,Reason - CUSTOMER NAME NOT MATCHING WITH PAN. Case 63348,name_mismatch
+Punjab National Bank,BANK_REMARK: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE. Case 93340,name_mismatch
+Punjab National Bank,Reason - CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,CUSTOMER NAME NOT MATCHING WITH PAN Ref 94449,name_mismatch
+Punjab National Bank,Status HOLD | ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,Remarks: CUSTOMER NAME NOT MATCHING WITH PAN. Case 83538,name_mismatch
+Punjab National Bank,Remarks: CUSTOMER NAME NOT MATCHING WITH PAN. Case 78768,name_mismatch
+Punjab National Bank,Status HOLD | NAME AS PER PAN DIFFERS. Case 67099,name_mismatch
+Punjab National Bank,ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE (63458),name_mismatch
+Punjab National Bank,Status HOLD | ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE. Case 16747,name_mismatch
+Punjab National Bank,Remarks: CUSTOMER NAME NOT MATCHING WITH PAN Ref 64883,name_mismatch
+Punjab National Bank,Remarks: NAME AS PER PAN DIFFERS,name_mismatch
+Punjab National Bank,Remarks: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE. Case 79421,name_mismatch
+Punjab National Bank,BANK_REMARK: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE (45624),name_mismatch
+Punjab National Bank,Remarks: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,BANK_REMARK: CUSTOMER NAME NOT MATCHING WITH PAN (13837),name_mismatch
+Punjab National Bank,Reason - CUSTOMER NAME NOT MATCHING WITH PAN,name_mismatch
+Punjab National Bank,Remarks: NAME AS PER PAN DIFFERS,name_mismatch
+Punjab National Bank,Remarks: ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE. Case 86394,name_mismatch
+Punjab National Bank,ONLY FIRST NAME AVAILABLE KYC NOT POSSIBLE,name_mismatch
+Punjab National Bank,Status HOLD | ADDRESS PROOF BLURRED. Case 85572,reupload_document
+Punjab National Bank,PAN COPY NOT READABLE (34933),reupload_document
+Punjab National Bank,BANK_REMARK: PAN COPY NOT READABLE. Case 24124,reupload_document
+Punjab National Bank,Reason - ADDRESS PROOF BLURRED (56803),reupload_document
+Punjab National Bank,Status HOLD | PAN COPY NOT READABLE (98753),reupload_document
+Punjab National Bank,BANK_REMARK: PAN COPY NOT READABLE,reupload_document
+Punjab National Bank,DOCUMENT NOT CLEAR PLS RESUBMIT Ref 80618,reupload_document
+Punjab National Bank,Remarks: ADDRESS PROOF BLURRED Ref 52514,reupload_document
+Punjab National Bank,Status HOLD | DOCUMENT NOT CLEAR PLS RESUBMIT (84276),reupload_document
+Punjab National Bank,BANK_REMARK: DOCUMENT NOT CLEAR PLS RESUBMIT,reupload_document
+Punjab National Bank,DOCUMENT NOT CLEAR PLS RESUBMIT Ref 55165,reupload_document
+Punjab National Bank,Status HOLD | PAN COPY NOT READABLE,reupload_document
+Punjab National Bank,PAN COPY NOT READABLE,reupload_document
+Punjab National Bank,Reason - ADDRESS PROOF BLURRED (63475),reupload_document
+Punjab National Bank,BANK_REMARK: DOCUMENT NOT CLEAR PLS RESUBMIT Ref 50095,reupload_document
+Punjab National Bank,Status HOLD | PAN COPY NOT READABLE (58910),reupload_document
+Punjab National Bank,BANK_REMARK: PAN COPY NOT READABLE Ref 86717,reupload_document
+Punjab National Bank,Reason - DOCUMENT NOT CLEAR PLS RESUBMIT. Case 55924,reupload_document
+Punjab National Bank,ADDRESS PROOF BLURRED,reupload_document
+Punjab National Bank,Status HOLD | DOCUMENT NOT CLEAR PLS RESUBMIT,reupload_document
+Punjab National Bank,ADDRESS PROOF BLURRED,reupload_document
+Punjab National Bank,PAN COPY NOT READABLE Ref 87241,reupload_document
+Punjab National Bank,ADDRESS PROOF BLURRED (55974),reupload_document
+Punjab National Bank,Remarks: PAN COPY NOT READABLE Ref 32757,reupload_document
+Punjab National Bank,Reason - DOCUMENT NOT CLEAR PLS RESUBMIT Ref 13000,reupload_document
+Punjab National Bank,BANK_REMARK: PAN COPY NOT READABLE Ref 47840,reupload_document
+Punjab National Bank,Status HOLD | DOCUMENT NOT CLEAR PLS RESUBMIT,reupload_document
+Punjab National Bank,Reason - PAN COPY NOT READABLE Ref 79968,reupload_document
+Punjab National Bank,BANK_REMARK: PAN COPY NOT READABLE (18692),reupload_document
+Punjab National Bank,PAN COPY NOT READABLE (47253),reupload_document
+Punjab National Bank,Status HOLD | ADDRESS PROOF BLURRED Ref 67827,reupload_document
+Punjab National Bank,Reason - ADDRESS PROOF BLURRED,reupload_document
+Punjab National Bank,PAN COPY NOT READABLE (88434),reupload_document
+Punjab National Bank,BANK_REMARK: PAN COPY NOT READABLE,reupload_document
+Punjab National Bank,Reason - DOCUMENT NOT CLEAR PLS RESUBMIT. Case 96330,reupload_document
+Punjab National Bank,ADDRESS PROOF BLURRED,reupload_document
+Punjab National Bank,Remarks: ADDRESS PROOF BLURRED. Case 14592,reupload_document
+Punjab National Bank,Status HOLD | ADDRESS PROOF BLURRED Ref 65545,reupload_document
+Punjab National Bank,Remarks: ADDRESS PROOF BLURRED,reupload_document
+Punjab National Bank,ADDRESS PROOF BLURRED. Case 99399,reupload_document
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO Ref 54297,redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO,redo_video_kyc
+Punjab National Bank,VKYC NOT COMPLETED,redo_video_kyc
+Punjab National Bank,BANK_REMARK: VKYC NOT COMPLETED,redo_video_kyc
+Punjab National Bank,VKYC CALL DISCONNECTED (47843),redo_video_kyc
+Punjab National Bank,Status HOLD | VKYC CALL DISCONNECTED,redo_video_kyc
+Punjab National Bank,Reason - VKYC CALL DISCONNECTED Ref 40721,redo_video_kyc
+Punjab National Bank,Remarks: VKYC CALL DISCONNECTED,redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO,redo_video_kyc
+Punjab National Bank,BANK_REMARK: FACE NOT VISIBLE IN VIDEO. Case 51925,redo_video_kyc
+Punjab National Bank,Status HOLD | VKYC NOT COMPLETED,redo_video_kyc
+Punjab National Bank,VKYC NOT COMPLETED,redo_video_kyc
+Punjab National Bank,Reason - VKYC CALL DISCONNECTED Ref 71562,redo_video_kyc
+Punjab National Bank,Reason - FACE NOT VISIBLE IN VIDEO. Case 46873,redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO,redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO,redo_video_kyc
+Punjab National Bank,Reason - VKYC NOT COMPLETED (61453),redo_video_kyc
+Punjab National Bank,VKYC CALL DISCONNECTED (31588),redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO Ref 16056,redo_video_kyc
+Punjab National Bank,Reason - VKYC NOT COMPLETED. Case 22041,redo_video_kyc
+Punjab National Bank,Reason - FACE NOT VISIBLE IN VIDEO (67648),redo_video_kyc
+Punjab National Bank,Remarks: VKYC CALL DISCONNECTED,redo_video_kyc
+Punjab National Bank,Reason - VKYC NOT COMPLETED,redo_video_kyc
+Punjab National Bank,BANK_REMARK: VKYC NOT COMPLETED Ref 23532,redo_video_kyc
+Punjab National Bank,VKYC NOT COMPLETED. Case 45470,redo_video_kyc
+Punjab National Bank,VKYC CALL DISCONNECTED. Case 83446,redo_video_kyc
+Punjab National Bank,Status HOLD | VKYC NOT COMPLETED (38694),redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO. Case 44490,redo_video_kyc
+Punjab National Bank,FACE NOT VISIBLE IN VIDEO Ref 68549,redo_video_kyc
+Punjab National Bank,VKYC CALL DISCONNECTED. Case 79294,redo_video_kyc
+Punjab National Bank,BANK_REMARK: FACE NOT VISIBLE IN VIDEO. Case 35813,redo_video_kyc
+Punjab National Bank,Remarks: FACE NOT VISIBLE IN VIDEO (40263),redo_video_kyc
+Punjab National Bank,Remarks: FACE NOT VISIBLE IN VIDEO Ref 70404,redo_video_kyc
+Punjab National Bank,Remarks: VKYC NOT COMPLETED (34255),redo_video_kyc
+Punjab National Bank,Remarks: FACE NOT VISIBLE IN VIDEO (88048),redo_video_kyc
+Punjab National Bank,VKYC NOT COMPLETED. Case 80769,redo_video_kyc
+Punjab National Bank,Status HOLD | VKYC NOT COMPLETED,redo_video_kyc
+Punjab National Bank,VKYC NOT COMPLETED (68094),redo_video_kyc
+Punjab National Bank,VKYC CALL DISCONNECTED,redo_video_kyc
+Punjab National Bank,Remarks: FACE NOT VISIBLE IN VIDEO Ref 30929,redo_video_kyc
+Punjab National Bank,Status HOLD | CIBIL SCORE LOW,credit_decline
+Punjab National Bank,Reason - INCOME CRITERIA NOT MET (69255),credit_decline
+Punjab National Bank,BANK_REMARK: INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET Ref 54069,credit_decline
+Punjab National Bank,Reason - INCOME CRITERIA NOT MET (20982),credit_decline
+Punjab National Bank,Status HOLD | CIBIL SCORE LOW Ref 35514,credit_decline
+Punjab National Bank,CIBIL SCORE LOW Ref 83856,credit_decline
+Punjab National Bank,Status HOLD | CIBIL SCORE LOW,credit_decline
+Punjab National Bank,Status HOLD | INCOME CRITERIA NOT MET (52029),credit_decline
+Punjab National Bank,Remarks: NOT ELIGIBLE AS PER BANK POLICY. Case 47486,credit_decline
+Punjab National Bank,CIBIL SCORE LOW Ref 29654,credit_decline
+Punjab National Bank,CIBIL SCORE LOW. Case 85604,credit_decline
+Punjab National Bank,Reason - NOT ELIGIBLE AS PER BANK POLICY. Case 77903,credit_decline
+Punjab National Bank,Status HOLD | NOT ELIGIBLE AS PER BANK POLICY (10598),credit_decline
+Punjab National Bank,BANK_REMARK: CIBIL SCORE LOW. Case 63213,credit_decline
+Punjab National Bank,Status HOLD | INCOME CRITERIA NOT MET (67964),credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET. Case 84213,credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET (80449),credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET (93659),credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET (86227),credit_decline
+Punjab National Bank,Reason - INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,BANK_REMARK: NOT ELIGIBLE AS PER BANK POLICY. Case 88539,credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,BANK_REMARK: INCOME CRITERIA NOT MET. Case 77050,credit_decline
+Punjab National Bank,BANK_REMARK: CIBIL SCORE LOW,credit_decline
+Punjab National Bank,CIBIL SCORE LOW,credit_decline
+Punjab National Bank,NOT ELIGIBLE AS PER BANK POLICY Ref 10715,credit_decline
+Punjab National Bank,BANK_REMARK: INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,Remarks: INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,Status HOLD | NOT ELIGIBLE AS PER BANK POLICY (47474),credit_decline
+Punjab National Bank,Remarks: NOT ELIGIBLE AS PER BANK POLICY (35332),credit_decline
+Punjab National Bank,BANK_REMARK: INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,BANK_REMARK: INCOME CRITERIA NOT MET Ref 12944,credit_decline
+Punjab National Bank,Remarks: NOT ELIGIBLE AS PER BANK POLICY (71087),credit_decline
+Punjab National Bank,Reason - INCOME CRITERIA NOT MET. Case 96583,credit_decline
+Punjab National Bank,Reason - NOT ELIGIBLE AS PER BANK POLICY. Case 11508,credit_decline
+Punjab National Bank,Reason - NOT ELIGIBLE AS PER BANK POLICY Ref 44349,credit_decline
+Punjab National Bank,Remarks: NOT ELIGIBLE AS PER BANK POLICY,credit_decline
+Punjab National Bank,CIBIL SCORE LOW. Case 84746,credit_decline
+Punjab National Bank,INCOME CRITERIA NOT MET,credit_decline
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH (22330),other
+Punjab National Bank,UNDER VERIFICATION Ref 35234,other
+Punjab National Bank,PENDING WITH BRANCH,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH Ref 89631,other
+Punjab National Bank,Reason - PENDING WITH BRANCH. Case 48832,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH. Case 62826,other
+Punjab National Bank,Remarks: UNDER VERIFICATION (39214),other
+Punjab National Bank,UNDER VERIFICATION (51266),other
+Punjab National Bank,PENDING WITH BRANCH,other
+Punjab National Bank,UNDER VERIFICATION,other
+Punjab National Bank,Remarks: PENDING WITH BRANCH (10720),other
+Punjab National Bank,PENDING WITH BRANCH,other
+Punjab National Bank,BANK_REMARK: UNDER VERIFICATION,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH,other
+Punjab National Bank,Status HOLD | PENDING WITH BRANCH. Case 12209,other
+Punjab National Bank,Status HOLD | PENDING WITH BRANCH. Case 50473,other
+Punjab National Bank,Reason - PENDING WITH BRANCH (46406),other
+Punjab National Bank,Reason - PENDING WITH BRANCH,other
+Punjab National Bank,Remarks: UNDER VERIFICATION Ref 15152,other
+Punjab National Bank,BANK_REMARK: UNDER VERIFICATION. Case 34753,other
+Punjab National Bank,PENDING WITH BRANCH,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH,other
+Punjab National Bank,BANK_REMARK: UNDER VERIFICATION. Case 25880,other
+Punjab National Bank,PENDING WITH BRANCH (23240),other
+Punjab National Bank,Reason - PENDING WITH BRANCH Ref 51648,other
+Punjab National Bank,UNDER VERIFICATION Ref 25885,other
+Punjab National Bank,Status HOLD | PENDING WITH BRANCH Ref 10238,other
+Punjab National Bank,Remarks: UNDER VERIFICATION,other
+Punjab National Bank,PENDING WITH BRANCH. Case 27890,other
+Punjab National Bank,PENDING WITH BRANCH Ref 24770,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH,other
+Punjab National Bank,UNDER VERIFICATION,other
+Punjab National Bank,PENDING WITH BRANCH,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH,other
+Punjab National Bank,BANK_REMARK: PENDING WITH BRANCH. Case 51247,other
+Punjab National Bank,Remarks: PENDING WITH BRANCH,other
+Punjab National Bank,Remarks: PENDING WITH BRANCH,other
+Punjab National Bank,PENDING WITH BRANCH Ref 90951,other
+Punjab National Bank,Status HOLD | PENDING WITH BRANCH,other
+Punjab National Bank,Reason - PENDING WITH BRANCH. Case 54493,other
+AU Small Finance Bank,BANK_REMARK: Applicant name differs from KYC records,name_mismatch
+AU Small Finance Bank,Remarks: Applicant name differs from KYC records. Case 72838,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN Ref 96815,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Applicant name differs from KYC records. Case 21639,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Name on application does not match PAN,name_mismatch
+AU Small Finance Bank,Name on application does not match PAN. Case 94890,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Name on application does not match PAN,name_mismatch
+AU Small Finance Bank,Status HOLD | Middle name mismatch with PAN. Case 80428,name_mismatch
+AU Small Finance Bank,Status HOLD | Applicant name differs from KYC records (41661),name_mismatch
+AU Small Finance Bank,BANK_REMARK: Applicant name differs from KYC records,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN,name_mismatch
+AU Small Finance Bank,Remarks: Name on application does not match PAN,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Name on application does not match PAN (16795),name_mismatch
+AU Small Finance Bank,BANK_REMARK: Applicant name differs from KYC records Ref 24376,name_mismatch
+AU Small Finance Bank,Remarks: Applicant name differs from KYC records. Case 78395,name_mismatch
+AU Small Finance Bank,Applicant name differs from KYC records (44388),name_mismatch
+AU Small Finance Bank,Remarks: Middle name mismatch with PAN (29089),name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN,name_mismatch
+AU Small Finance Bank,Reason - Applicant name differs from KYC records. Case 34696,name_mismatch
+AU Small Finance Bank,Middle name mismatch with PAN (34964),name_mismatch
+AU Small Finance Bank,Remarks: Name on application does not match PAN,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN. Case 36814,name_mismatch
+AU Small Finance Bank,Status HOLD | Middle name mismatch with PAN,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN Ref 59641,name_mismatch
+AU Small Finance Bank,Status HOLD | Name on application does not match PAN (91114),name_mismatch
+AU Small Finance Bank,Middle name mismatch with PAN (68284),name_mismatch
+AU Small Finance Bank,Applicant name differs from KYC records (90798),name_mismatch
+AU Small Finance Bank,Remarks: Name on application does not match PAN,name_mismatch
+AU Small Finance Bank,Applicant name differs from KYC records Ref 85566,name_mismatch
+AU Small Finance Bank,Name on application does not match PAN Ref 36495,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Applicant name differs from KYC records,name_mismatch
+AU Small Finance Bank,Reason - Middle name mismatch with PAN (15702),name_mismatch
+AU Small Finance Bank,BANK_REMARK: Name on application does not match PAN,name_mismatch
+AU Small Finance Bank,Reason - Name on application does not match PAN (81839),name_mismatch
+AU Small Finance Bank,Status HOLD | Middle name mismatch with PAN. Case 67268,name_mismatch
+AU Small Finance Bank,Reason - Applicant name differs from KYC records,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN,name_mismatch
+AU Small Finance Bank,BANK_REMARK: Middle name mismatch with PAN Ref 47868,name_mismatch
+AU Small Finance Bank,Remarks: Applicant name differs from KYC records,name_mismatch
+AU Small Finance Bank,Please share a clearer copy of address proof (61140),reupload_document
+AU Small Finance Bank,BANK_REMARK: Document image is blurred Ref 51902,reupload_document
+AU Small Finance Bank,Document image is blurred,reupload_document
+AU Small Finance Bank,BANK_REMARK: Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,Reason - Please share a clearer copy of address proof Ref 77942,reupload_document
+AU Small Finance Bank,Reason - Uploaded document is unreadable,reupload_document
+AU Small Finance Bank,Remarks: Uploaded document is unreadable Ref 94526,reupload_document
+AU Small Finance Bank,Reason - Document image is blurred. Case 34357,reupload_document
+AU Small Finance Bank,Status HOLD | Document image is blurred. Case 18517,reupload_document
+AU Small Finance Bank,Status HOLD | Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,BANK_REMARK: Document image is blurred (49467),reupload_document
+AU Small Finance Bank,Status HOLD | Document image is blurred,reupload_document
+AU Small Finance Bank,Reason - Uploaded document is unreadable,reupload_document
+AU Small Finance Bank,Reason - Please share a clearer copy of address proof. Case 22481,reupload_document
+AU Small Finance Bank,Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,Document image is blurred (88821),reupload_document
+AU Small Finance Bank,Reason - Please share a clearer copy of address proof. Case 95431,reupload_document
+AU Small Finance Bank,Uploaded document is unreadable,reupload_document
+AU Small Finance Bank,Document image is blurred,reupload_document
+AU Small Finance Bank,BANK_REMARK: Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,Remarks: Document image is blurred (43918),reupload_document
+AU Small Finance Bank,Reason - Please share a clearer copy of address proof. Case 11278,reupload_document
+AU Small Finance Bank,Remarks: Uploaded document is unreadable Ref 16789,reupload_document
+AU Small Finance Bank,Reason - Please share a clearer copy of address proof Ref 67293,reupload_document
+AU Small Finance Bank,BANK_REMARK: Please share a clearer copy of address proof. Case 57788,reupload_document
+AU Small Finance Bank,Reason - Uploaded document is unreadable (43693),reupload_document
+AU Small Finance Bank,Document image is blurred. Case 55308,reupload_document
+AU Small Finance Bank,Remarks: Uploaded document is unreadable Ref 97619,reupload_document
+AU Small Finance Bank,BANK_REMARK: Document image is blurred Ref 83832,reupload_document
+AU Small Finance Bank,Document image is blurred,reupload_document
+AU Small Finance Bank,Remarks: Please share a clearer copy of address proof Ref 57875,reupload_document
+AU Small Finance Bank,Reason - Please share a clearer copy of address proof,reupload_document
+AU Small Finance Bank,Document image is blurred,reupload_document
+AU Small Finance Bank,BANK_REMARK: Please share a clearer copy of address proof. Case 47341,reupload_document
+AU Small Finance Bank,Remarks: Document image is blurred Ref 27219,reupload_document
+AU Small Finance Bank,Reason - Uploaded document is unreadable,reupload_document
+AU Small Finance Bank,BANK_REMARK: Document image is blurred. Case 53916,reupload_document
+AU Small Finance Bank,Reason - Document image is blurred (48785),reupload_document
+AU Small Finance Bank,Status HOLD | Video KYC could not be completed. Case 63783,redo_video_kyc
+AU Small Finance Bank,Video KYC session expired,redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC session expired Ref 13046,redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC session expired (79659),redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Video KYC session expired (47363),redo_video_kyc
+AU Small Finance Bank,Status HOLD | Video KYC could not be completed,redo_video_kyc
+AU Small Finance Bank,Video KYC session expired. Case 97861,redo_video_kyc
+AU Small Finance Bank,Video KYC could not be completed Ref 83884,redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC could not be completed,redo_video_kyc
+AU Small Finance Bank,Video KYC could not be completed. Case 87472,redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC session expired (30871),redo_video_kyc
+AU Small Finance Bank,Video KYC could not be completed,redo_video_kyc
+AU Small Finance Bank,Remarks: Customer face not clear on video call Ref 61143,redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Video KYC could not be completed (39174),redo_video_kyc
+AU Small Finance Bank,Video KYC could not be completed Ref 99023,redo_video_kyc
+AU Small Finance Bank,Video KYC could not be completed Ref 86147,redo_video_kyc
+AU Small Finance Bank,Video KYC could not be completed Ref 61961,redo_video_kyc
+AU Small Finance Bank,Customer face not clear on video call (97333),redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC session expired Ref 62864,redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC session expired,redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Customer face not clear on video call (37610),redo_video_kyc
+AU Small Finance Bank,Reason - Customer face not clear on video call,redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Video KYC could not be completed. Case 60213,redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC could not be completed (69928),redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Customer face not clear on video call,redo_video_kyc
+AU Small Finance Bank,Customer face not clear on video call (57704),redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Customer face not clear on video call (51346),redo_video_kyc
+AU Small Finance Bank,Status HOLD | Customer face not clear on video call Ref 11787,redo_video_kyc
+AU Small Finance Bank,Customer face not clear on video call,redo_video_kyc
+AU Small Finance Bank,Remarks: Customer face not clear on video call. Case 61384,redo_video_kyc
+AU Small Finance Bank,Status HOLD | Video KYC could not be completed,redo_video_kyc
+AU Small Finance Bank,Status HOLD | Video KYC could not be completed. Case 63580,redo_video_kyc
+AU Small Finance Bank,Reason - Customer face not clear on video call (88534),redo_video_kyc
+AU Small Finance Bank,Reason - Video KYC could not be completed,redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Video KYC session expired (30226),redo_video_kyc
+AU Small Finance Bank,Remarks: Video KYC could not be completed Ref 36326,redo_video_kyc
+AU Small Finance Bank,Reason - Customer face not clear on video call,redo_video_kyc
+AU Small Finance Bank,Customer face not clear on video call Ref 64468,redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Video KYC could not be completed. Case 37027,redo_video_kyc
+AU Small Finance Bank,Reason - Customer face not clear on video call Ref 68193,redo_video_kyc
+AU Small Finance Bank,BANK_REMARK: Application does not meet credit policy Ref 19070,credit_decline
+AU Small Finance Bank,BANK_REMARK: Application does not meet credit policy,credit_decline
+AU Small Finance Bank,Low credit score (17313),credit_decline
+AU Small Finance Bank,Credit bureau check not satisfied (80487),credit_decline
+AU Small Finance Bank,Status HOLD | Application does not meet credit policy (99583),credit_decline
+AU Small Finance Bank,Remarks: Credit bureau check not satisfied,credit_decline
+AU Small Finance Bank,Remarks: Low credit score,credit_decline
+AU Small Finance Bank,Reason - Application does not meet credit policy,credit_decline
+AU Small Finance Bank,BANK_REMARK: Low credit score Ref 50546,credit_decline
+AU Small Finance Bank,BANK_REMARK: Low credit score. Case 92271,credit_decline
+AU Small Finance Bank,Low credit score (24299),credit_decline
+AU Small Finance Bank,Remarks: Low credit score (49520),credit_decline
+AU Small Finance Bank,Status HOLD | Low credit score (10815),credit_decline
+AU Small Finance Bank,BANK_REMARK: Low credit score Ref 69219,credit_decline
+AU Small Finance Bank,Remarks: Application does not meet credit policy (13361),credit_decline
+AU Small Finance Bank,Status HOLD | Credit bureau check not satisfied,credit_decline
+AU Small Finance Bank,Remarks: Credit bureau check not satisfied,credit_decline
+AU Small Finance Bank,Status HOLD | Application does not meet credit policy,credit_decline
+AU Small Finance Bank,Application does not meet credit policy. Case 92230,credit_decline
+AU Small Finance Bank,Credit bureau check not satisfied (39322),credit_decline
+AU Small Finance Bank,Status HOLD | Application does not meet credit policy Ref 67048,credit_decline
+AU Small Finance Bank,Status HOLD | Application does not meet credit policy,credit_decline
+AU Small Finance Bank,Status HOLD | Credit bureau check not satisfied,credit_decline
+AU Small Finance Bank,Status HOLD | Credit bureau check not satisfied (31376),credit_decline
+AU Small Finance Bank,Low credit score (58950),credit_decline
+AU Small Finance Bank,Status HOLD | Low credit score (19853),credit_decline
+AU Small Finance Bank,Status HOLD | Application does not meet credit policy (63902),credit_decline
+AU Small Finance Bank,BANK_REMARK: Application does not meet credit policy (92408),credit_decline
+AU Small Finance Bank,Status HOLD | Credit bureau check not satisfied Ref 13672,credit_decline
+AU Small Finance Bank,Credit bureau check not satisfied (24420),credit_decline
+AU Small Finance Bank,BANK_REMARK: Low credit score,credit_decline
+AU Small Finance Bank,Reason - Application does not meet credit policy Ref 54479,credit_decline
+AU Small Finance Bank,Status HOLD | Low credit score,credit_decline
+AU Small Finance Bank,Remarks: Low credit score. Case 21448,credit_decline
+AU Small Finance Bank,Status HOLD | Application does not meet credit policy Ref 80519,credit_decline
+AU Small Finance Bank,Low credit score (22630),credit_decline
+AU Small Finance Bank,Reason - Application does not meet credit policy,credit_decline
+AU Small Finance Bank,Reason - Low credit score Ref 94581,credit_decline
+AU Small Finance Bank,Reason - Application does not meet credit policy,credit_decline
+AU Small Finance Bank,Credit bureau check not satisfied. Case 93598,credit_decline
+AU Small Finance Bank,Status HOLD | Application under internal review,other
+AU Small Finance Bank,BANK_REMARK: Application under internal review,other
+AU Small Finance Bank,Status HOLD | Awaiting operations confirmation (11240),other
+AU Small Finance Bank,Awaiting operations confirmation,other
+AU Small Finance Bank,Reason - Application under internal review Ref 21358,other
+AU Small Finance Bank,Reason - Application under internal review (17537),other
+AU Small Finance Bank,Reason - Awaiting operations confirmation (33954),other
+AU Small Finance Bank,Reason - Awaiting operations confirmation. Case 89282,other
+AU Small Finance Bank,Status HOLD | Awaiting operations confirmation. Case 21332,other
+AU Small Finance Bank,Application under internal review,other
+AU Small Finance Bank,Remarks: Awaiting operations confirmation. Case 60450,other
+AU Small Finance Bank,Reason - Application under internal review,other
+AU Small Finance Bank,Remarks: Application under internal review Ref 22801,other
+AU Small Finance Bank,Awaiting operations confirmation (63184),other
+AU Small Finance Bank,Application under internal review,other
+AU Small Finance Bank,Remarks: Application under internal review Ref 78966,other
+AU Small Finance Bank,Awaiting operations confirmation. Case 64966,other
+AU Small Finance Bank,BANK_REMARK: Application under internal review,other
+AU Small Finance Bank,Reason - Application under internal review. Case 10798,other
+AU Small Finance Bank,BANK_REMARK: Awaiting operations confirmation (44347),other
+AU Small Finance Bank,Remarks: Awaiting operations confirmation. Case 43172,other
+AU Small Finance Bank,Application under internal review Ref 87317,other
+AU Small Finance Bank,Reason - Application under internal review (18735),other
+AU Small Finance Bank,Reason - Application under internal review. Case 88429,other
+AU Small Finance Bank,Status HOLD | Application under internal review. Case 40138,other
+AU Small Finance Bank,BANK_REMARK: Awaiting operations confirmation Ref 44490,other
+AU Small Finance Bank,Remarks: Awaiting operations confirmation. Case 90951,other
+AU Small Finance Bank,Remarks: Application under internal review (36508),other
+AU Small Finance Bank,Application under internal review. Case 88701,other
+AU Small Finance Bank,Awaiting operations confirmation (19822),other
+AU Small Finance Bank,BANK_REMARK: Awaiting operations confirmation Ref 99071,other
+AU Small Finance Bank,BANK_REMARK: Awaiting operations confirmation. Case 32339,other
+AU Small Finance Bank,Remarks: Awaiting operations confirmation (65653),other
+AU Small Finance Bank,Status HOLD | Application under internal review,other
+AU Small Finance Bank,Awaiting operations confirmation,other
+AU Small Finance Bank,Status HOLD | Application under internal review,other
+AU Small Finance Bank,Awaiting operations confirmation,other
+AU Small Finance Bank,Application under internal review,other
+AU Small Finance Bank,Status HOLD | Awaiting operations confirmation. Case 92480,other
+AU Small Finance Bank,Status HOLD | Application under internal review. Case 93148,other

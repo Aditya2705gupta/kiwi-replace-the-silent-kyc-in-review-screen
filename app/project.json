@@ -1,0 +1,32 @@
+{
+  "track": "product",
+  "teardown": "public: no account (Aditya is not eligible for a Kiwi card), journey rebuilt from public sources in research/teardown.md",
+  "dataSource": {
+    "kind": "synthetic",
+    "urls": [
+      "https://gokiwi.in/helpcenter/cardapplication/4c2/",
+      "https://faayda.com/cards/kiwi-rupay",
+      "https://apptail.io/app/kiwi-rupay-credit-card-on-upi-iiSm/india",
+      "https://www.appbrain.com/app/kiwi-rupay-upi-credit-card/in.gokiwi.kiwitpap"
+    ],
+    "why": "Application and KYC data is private. 6,000 synthetic applications are shaped to public facts: three issuing banks, a stated 7-10 working-day bank review, and user reports of month-long waits."
+  },
+  "title": "Tell card applicants what happens next while the bank reviews them",
+  "summary": "Kiwi applicants wait on a partner bank behind a silent 'KYC in review' screen, and some wait a month. I sized the wait in a synthetic funnel (43.8% sit in bank review over 7 days) and built a status tracker that shows the usual wait per bank and turns a bank's hold message into one action, with a fallback when the mapper is unsure.",
+  "pitch": "In a synthetic Kiwi funnel, 43.8% of applicants wait over 7 days on a silent 'KYC in review' screen. I built a tracker that shows the usual wait per bank and turns bank hold messages into one fix.",
+  "headlineMetric": "43.8% of applications wait over 7 days in bank review; median 12 days from applying to an active card (synthetic)",
+  "skills": [
+    "SQL",
+    "Python",
+    "ML (text classification)",
+    "A/B test design",
+    "Product thinking",
+    "Business analysis"
+  ],
+  "intro": {
+    "problem": "After video KYC, Kiwi applicants see 'KYC in review' with no timeline, and some wait a month without knowing if anything is wrong.",
+    "evidence": "App Store review: 'I have been waiting for the approval from last 1 month, but till date its showing your KYC is in review.' KYC friction is about 4 of 20 recent reviews.",
+    "solution": "A status tracker that shows the stage, the usual wait at the applicant's bank, and for a bank hold the one thing to fix, with a safe fallback line.",
+    "tryFirst": "Switch between Today and With tracker, then drag Days since video KYC past 17 and set the bank's answer to On hold."
+  }
+}

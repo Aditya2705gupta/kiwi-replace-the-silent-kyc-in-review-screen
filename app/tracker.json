@@ -1,0 +1,322 @@
+{
+ "headline": {
+  "median_days_to_activation": 12.0,
+  "over_7_days_in_review_pct": 43.8,
+  "over_7_days_in_review_pct_by_bank": {
+   "AU Small Finance Bank": 43.6,
+   "Punjab National Bank": 62.0,
+   "YES Bank": 34.1
+  },
+  "activated_14d_pct": 35.5,
+  "applications": 6000
+ },
+ "review_days": {
+  "YES Bank": {
+   "p50": 6.0,
+   "p90": 12.0
+  },
+  "AU Small Finance Bank": {
+   "p50": 7.0,
+   "p90": 14.0
+  },
+  "Punjab National Bank": {
+   "p50": 9.0,
+   "p90": 17.4
+  }
+ },
+ "sizing_per_1000_applications": {
+  "fixable_holds": 96.8,
+  "fix_rate_today_pct": 45.1,
+  "fix_rate_with_tracker_pct (assumed)": 70.0,
+  "approved_after_fix_pct": 86.6,
+  "activation_after_approval_pct": 85.8,
+  "recovered_activations": 17.9,
+  "support_contacts_today": 287.7,
+  "contacts_avoided (assumed 30%)": 86.3,
+  "support_hours_saved (8 min each, assumed)": 11.5
+ },
+ "ab_test": {
+  "baseline_activated_14d_pct": 35.5,
+  "mde_points": 2.0,
+  "applicants_per_arm": 9092
+ },
+ "mapper": {
+  "threshold": 0.5,
+  "summary": {
+   "cases": 40,
+   "rule_exact_match_pct": 75.0,
+   "model_exact_match_pct": 90.0,
+   "correct_at_threshold": 33,
+   "fallback_at_threshold": 5,
+   "wrong_at_threshold": 2
+  },
+  "actions": {
+   "name_mismatch": {
+    "problem": "Your name doesn't match your PAN",
+    "button": "Edit your name"
+   },
+   "reupload_document": {
+    "problem": "The bank couldn't read a document",
+    "button": "Upload the document again"
+   },
+   "redo_video_kyc": {
+    "problem": "Your video KYC didn't go through",
+    "button": "Start video KYC again"
+   },
+   "credit_decline": {
+    "problem": "The bank didn't approve this card",
+    "button": null
+   },
+   "other": {
+    "problem": "The bank has paused your application",
+    "button": "Get help"
+   }
+  },
+  "fallback": {
+   "problem": "The bank has paused your application",
+   "button": "Get help"
+  },
+  "cases": [
+   {
+    "message": "Applicant's middle name missing compared to PAN card",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.97
+   },
+   {
+    "message": "Only first name captured; agent unable to verify identity",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.61
+   },
+   {
+    "message": "NAME MISMATCH - PAN SHOWS FULL NAME",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.99
+   },
+   {
+    "message": "NM04 Spelling of name differs from PAN",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.97
+   },
+   {
+    "message": "Father's name entered in place of applicant name",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.94
+   },
+   {
+    "message": "Name not matching as per Aadhaar",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.96
+   },
+   {
+    "message": "PAN copy is cropped, share full image",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.96
+   },
+   {
+    "message": "DOC09 Photo of document too dark",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.96
+   },
+   {
+    "message": "ADDRESS PROOF EXPIRED PLS UPLOAD NEW",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.92
+   },
+   {
+    "message": "Address proof image is not readable",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 1.0
+   },
+   {
+    "message": "Signature on document not visible",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.62
+   },
+   {
+    "message": "Please re-upload a clear PAN photo",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.83
+   },
+   {
+    "message": "Video call disconnected before completion",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.98
+   },
+   {
+    "message": "VK15 Customer not in India at time of VKYC",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.83
+   },
+   {
+    "message": "ORIGINAL PAN NOT SHOWN ON VIDEO",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.72
+   },
+   {
+    "message": "Liveness failed during video verification",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.89
+   },
+   {
+    "message": "Poor network, video KYC incomplete",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.97
+   },
+   {
+    "message": "Customer's face was not visible during the VKYC",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.97
+   },
+   {
+    "message": "CIBIL BELOW CUTOFF",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.82
+   },
+   {
+    "message": "CR29 Multiple recent bureau enquiries",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.65
+   },
+   {
+    "message": "Thin credit file, declined as per policy",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.97
+   },
+   {
+    "message": "Existing overdue observed in bureau",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.77
+   },
+   {
+    "message": "Declined: does not meet the bank's credit policy",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.99
+   },
+   {
+    "message": "Low credit score, application not approved",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.93
+   },
+   {
+    "message": "Case parked, awaiting ops confirmation",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.92
+   },
+   {
+    "message": "OT97 Dedupe check in progress",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.35
+   },
+   {
+    "message": "PENDING FOR BRANCH SIGN OFF",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.97
+   },
+   {
+    "message": "Referred to the risk team for manual review",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.95
+   },
+   {
+    "message": "Existing customer of bank, card mapping pending",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.42
+   },
+   {
+    "message": "Application kept under verification",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.97
+   },
+   {
+    "message": "Credit card already issued to customer by bank - duplicate",
+    "expected_action": "other",
+    "model": "credit_decline",
+    "confidence": 0.51
+   },
+   {
+    "message": "Name and photo on PAN not clear in uploaded copy",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.66
+   },
+   {
+    "message": "Original PAN not shown on call, name verified",
+    "expected_action": "redo_video_kyc",
+    "model": "name_mismatch",
+    "confidence": 0.49
+   },
+   {
+    "message": "Agent could not hear the customer, session closed",
+    "expected_action": "redo_video_kyc",
+    "model": "redo_video_kyc",
+    "confidence": 0.58
+   },
+   {
+    "message": "DPD 90+ in last 12 months",
+    "expected_action": "credit_decline",
+    "model": "redo_video_kyc",
+    "confidence": 0.26
+   },
+   {
+    "message": "Selfie does not match PAN photograph",
+    "expected_action": "redo_video_kyc",
+    "model": "name_mismatch",
+    "confidence": 0.75
+   },
+   {
+    "message": "Video KYC done but credit score below cutoff",
+    "expected_action": "credit_decline",
+    "model": "credit_decline",
+    "confidence": 0.77
+   },
+   {
+    "message": "Policy check pending at bank, no action needed",
+    "expected_action": "other",
+    "model": "other",
+    "confidence": 0.45
+   },
+   {
+    "message": "Mismatch between application and PAN records",
+    "expected_action": "name_mismatch",
+    "model": "name_mismatch",
+    "confidence": 0.9
+   },
+   {
+    "message": "Aadhaar scan too dark to read",
+    "expected_action": "reupload_document",
+    "model": "reupload_document",
+    "confidence": 0.59
+   }
+  ]
+ }
+}

@@ -1,0 +1,41 @@
+message,expected_action
+Applicant's middle name missing compared to PAN card,name_mismatch
+Only first name captured; agent unable to verify identity,name_mismatch
+NAME MISMATCH - PAN SHOWS FULL NAME,name_mismatch
+NM04 Spelling of name differs from PAN,name_mismatch
+Father's name entered in place of applicant name,name_mismatch
+Name not matching as per Aadhaar,name_mismatch
+"PAN copy is cropped, share full image",reupload_document
+DOC09 Photo of document too dark,reupload_document
+ADDRESS PROOF EXPIRED PLS UPLOAD NEW,reupload_document
+Address proof image is not readable,reupload_document
+Signature on document not visible,reupload_document
+Please re-upload a clear PAN photo,reupload_document
+Video call disconnected before completion,redo_video_kyc
+VK15 Customer not in India at time of VKYC,redo_video_kyc
+ORIGINAL PAN NOT SHOWN ON VIDEO,redo_video_kyc
+Liveness failed during video verification,redo_video_kyc
+"Poor network, video KYC incomplete",redo_video_kyc
+Customer's face was not visible during the VKYC,redo_video_kyc
+CIBIL BELOW CUTOFF,credit_decline
+CR29 Multiple recent bureau enquiries,credit_decline
+"Thin credit file, declined as per policy",credit_decline
+Existing overdue observed in bureau,credit_decline
+Declined: does not meet the bank's credit policy,credit_decline
+"Low credit score, application not approved",credit_decline
+"Case parked, awaiting ops confirmation",other
+OT97 Dedupe check in progress,other
+PENDING FOR BRANCH SIGN OFF,other
+Referred to the risk team for manual review,other
+"Existing customer of bank, card mapping pending",other
+Application kept under verification,other
+Credit card already issued to customer by bank - duplicate,other
+Name and photo on PAN not clear in uploaded copy,reupload_document
+"Original PAN not shown on call, name verified",redo_video_kyc
+"Agent could not hear the customer, session closed",redo_video_kyc
+DPD 90+ in last 12 months,credit_decline
+Selfie does not match PAN photograph,redo_video_kyc
+Video KYC done but credit score below cutoff,credit_decline
+"Policy check pending at bank, no action needed",other
+Mismatch between application and PAN records,name_mismatch
+Aadhaar scan too dark to read,reupload_document

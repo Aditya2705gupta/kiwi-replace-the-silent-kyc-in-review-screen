@@ -4,30 +4,71 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
-  <title>Replace the silent 'KYC in review' screen with a status tracker that says what happens next</title>
+  <title>Card application status tracker</title>
   <style>
-    :root { --page: #f0f2f5; --panel: #fff; --text: #1c1e21; --text-2: #65676b; --line: #e4e6eb; --blue: #0866ff; }
+    :root {
+      --page: #f4f4f2; --panel: #fff; --text: #1d1f21; --text-2: #5c6066; --line: #dedfe0;
+      --accent: #0d6b62; --accent-text: #fff;
+      --done: #1e7b3c; --done-bg: #e6f3ea; --you: #1f55c0; --you-bg: #e8eefb;
+      --warn: #8a5300; --warn-bg: #fdf1dc; --err: #b3261e; --err-bg: #fbe7e5; --neutral-bg: #eeefef;
+    }
     * { box-sizing: border-box; }
-    body { font: 15px/1.4 system-ui, -apple-system, "Segoe UI", sans-serif; margin: 0; color: var(--text); background: var(--page); }
-    header, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+    body { font: 15px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+           margin: 0; color: var(--text); background: var(--page); }
+    header, main, footer { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
     header { display: flex; align-items: center; gap: 12px; padding-top: 24px; }
-    h1 { font-size: 22px; margin: 0; flex: 1; }
-    .panel { background: var(--panel); border-radius: 8px; box-shadow: 0 1px 2px rgba(0,0,0,.12); padding: 20px; margin: 16px 0; }
-    .btn { border: 0; border-radius: 6px; padding: 8px 12px; font: 600 14px system-ui, sans-serif; background: var(--line); cursor: pointer; }
-    .btn-blue { background: var(--blue); color: #fff; }
-    footer { color: var(--text-2); font-size: 13px; padding-bottom: 32px; }
-    dialog { border: 0; border-radius: 10px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-sizing: border-box; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+    h1 { font-size: 21px; margin: 0; flex: 1; }
+    h2 { font-size: 15px; margin: 0 0 12px; }
+    main { display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 24px; margin-top: 20px; align-items: start; }
+    @media (max-width: 820px) { main { grid-template-columns: 1fr; } #preview { order: -1; } .phone { min-height: 420px; } }
+    .panel { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 20px; }
+    .btn { border: 1px solid var(--line); border-radius: 6px; padding: 8px 14px; font: 600 14px inherit;
+           font-family: inherit; background: var(--panel); color: var(--text); cursor: pointer; }
+    .btn-primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); width: 100%; margin-top: 12px; }
+    label, .label { display: block; font-weight: 600; font-size: 13px; margin: 16px 0 6px; }
+    label:first-of-type { margin-top: 0; }
+    select, input[type=range] { width: 100%; font: inherit; }
+    select { padding: 7px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
+    .row { display: flex; justify-content: space-between; gap: 12px; }
+    output { font-variant-numeric: tabular-nums; color: var(--text-2); font-weight: 400; }
+    .hint { color: var(--text-2); font-size: 13px; margin: 6px 0 0; }
+    fieldset { border: 0; padding: 0; margin: 0; }
+    fieldset:disabled { opacity: .45; }
+    .mapper { border-top: 1px solid var(--line); margin-top: 20px; padding-top: 16px; }
+    dl.facts { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; margin: 12px 0 0; font-size: 14px; }
+    dl.facts dt { color: var(--text-2); } dl.facts dd { margin: 0; }
+    meter { width: 100px; vertical-align: middle; }
+    .seg { display: flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; margin-bottom: 14px; }
+    .seg button { flex: 1; border: 0; padding: 8px; background: var(--panel); font: 600 14px inherit; font-family: inherit; cursor: pointer; color: var(--text-2); }
+    .seg button[aria-pressed=true] { background: var(--text); color: #fff; }
+    .phone { border: 1px solid #c9cbcd; border-radius: 28px; padding: 22px 18px; background: var(--panel); min-height: 540px; }
+    .phone h3 { font-size: 17px; margin: 0 0 16px; }
+    .badge { display: inline-block; font-size: 13px; font-weight: 600; padding: 3px 10px; border-radius: 12px; background: var(--neutral-bg); }
+    .badge.done { background: var(--done-bg); color: var(--done); } .badge.you { background: var(--you-bg); color: var(--you); }
+    .badge.warn { background: var(--warn-bg); color: var(--warn); } .badge.err { background: var(--err-bg); color: var(--err); }
+    ol.steps { list-style: none; padding: 0; margin: 0 0 18px; }
+    ol.steps li { position: relative; padding: 0 0 16px 30px; color: var(--text-2); }
+    ol.steps li::before { content: ""; position: absolute; left: 4px; top: 4px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #b9bcbf; background: var(--panel); }
+    ol.steps li:not(:last-child)::after { content: ""; position: absolute; left: 10px; top: 20px; bottom: 0; width: 2px; background: var(--line); }
+    ol.steps li.done { color: var(--text); } ol.steps li.done::before { background: var(--done); border-color: var(--done); }
+    ol.steps li.now { color: var(--text); font-weight: 600; } ol.steps li.now::before { border-color: var(--text); background: var(--text); }
+    .card { border: 1px solid var(--line); border-radius: 10px; padding: 14px; }
+    .card p { margin: 8px 0 0; }
+    .muted { color: var(--text-2); font-size: 14px; }
+    .today { text-align: center; padding-top: 80px; }
+    .today .spinner { width: 44px; height: 44px; border: 4px solid var(--line); border-top-color: #9a9da1; border-radius: 50%; margin: 0 auto 18px; animation: spin 1.2s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .today .spinner { animation: none; } }
+    .note { color: var(--text-2); font-size: 13px; margin: 10px 4px 0; }
+    footer { color: var(--text-2); font-size: 13px; padding: 28px 20px 32px; }
+    dialog { border: 0; border-radius: 10px; padding: 24px; width: min(440px, calc(100vw - 32px)); max-width: none; box-shadow: 0 8px 30px rgba(0,0,0,.2); }
     dialog dt { font-weight: 600; margin-top: 10px; } dialog dd { margin: 2px 0 0; color: var(--text-2); }
-    :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+    :focus-visible { outline: 2px solid var(--you); outline-offset: 2px; }
   </style>
   <script>
-    // Live site only (*.vercel.app): the data comes from /api/data and usage goes to PostHog. Locally and in
-    // ./check.sh the same numbers come from data.json and nothing is tracked.
+    // Live site only (*.vercel.app): usage goes to PostHog. Locally and in ./check.sh nothing is tracked.
     const live = location.hostname.endsWith(".vercel.app");
-    // loadData() → {fetched_at, views: {name: rows}}. Data projects show fetched_at as "Data last updated".
-    window.loadData = () => (live ? fetch("/api/data").then((r) => (r.ok ? r.json() : Promise.reject())) : Promise.reject())
-      .catch(() => fetch("data.json").then((r) => r.json()));
-    // track("step_done", {step: "..."}): events are screen_viewed, step_done and feature_used.
+    window.loadData = () => fetch("tracker.json").then((r) => r.json());
     window.track = () => {};
     if (live && "phc_tyJh4sL4Merm9C9ewi76XCGo4HarQcCXthbJfKyQY4tc".startsWith("phc_")) {
       const s = document.createElement("script");
@@ -44,32 +85,159 @@
 </head>
 <body>
   <header>
-    <h1>Replace the silent 'KYC in review' screen with a status tracker that says what happens next</h1>
+    <h1>Card application status tracker</h1>
     <button class="btn" id="about">About</button>
   </header>
   <main>
-    <section class="panel" id="app">
-      <!-- The prototype: one screen, real inputs that recompute results from the data in this folder. -->
+    <section class="panel" aria-labelledby="scenario-title">
+      <h2 id="scenario-title">Applicant's situation</h2>
+      <label for="bank">Issuing bank</label>
+      <select id="bank"></select>
+
+      <label for="days"><span class="row"><span>Days since video KYC</span><output id="days-out" for="days"></output></span></label>
+      <input id="days" type="range" min="0" max="40" value="12">
+
+      <label for="answer">Bank's answer so far</label>
+      <select id="answer">
+        <option value="review">None yet, still reviewing</option>
+        <option value="hold">On hold</option>
+        <option value="rejected">Not approved</option>
+        <option value="approved">Approved</option>
+      </select>
+
+      <fieldset id="mapper" class="mapper">
+        <h2>Bank's reason, mapped to one action</h2>
+        <label for="message">Bank's message (from the 40-case test set)</label>
+        <select id="message"></select>
+        <dl class="facts">
+          <dt>Mapped to</dt><dd id="m-action"></dd>
+          <dt>Confidence</dt><dd><meter id="m-meter" min="0" max="1"></meter> <span id="m-conf"></span></dd>
+          <dt>Applicant sees</dt><dd id="m-shown"></dd>
+        </dl>
+        <label for="threshold"><span class="row"><span>Show the mapped action above</span><output id="th-out" for="threshold"></output></span></label>
+        <input id="threshold" type="range" min="0.3" max="0.9" step="0.05">
+        <p class="hint" id="th-score"></p>
+      </fieldset>
+    </section>
+
+    <section id="preview" aria-labelledby="phone-title">
+      <div class="seg" role="group" aria-label="Screen version">
+        <button id="v-today" aria-pressed="false">Today</button>
+        <button id="v-tracker" aria-pressed="true">With tracker</button>
+      </div>
+      <div class="phone" aria-live="polite">
+        <h3 id="phone-title">Application status</h3>
+        <div id="screen"></div>
+      </div>
+      <p class="note" id="note"></p>
     </section>
   </main>
-  <footer>Independent prototype built for Kiwi by Aditya Gupta. Not affiliated with Kiwi. Synthetic data.</footer>
+  <footer>Independent prototype for Kiwi by Aditya Gupta. Not affiliated with Kiwi. Synthetic data; the "Today" screen is rebuilt from public reports.</footer>
 
   <dialog id="intro" aria-labelledby="intro-title">
-    <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Replace the silent 'KYC in review' screen with a status tracker that says what happens next</h2>
+    <h2 id="intro-title" style="margin:0 0 4px;font-size:18px">Card application status tracker</h2>
     <dl id="intro-body"></dl>
-    <form method="dialog" style="margin-top:16px"><button class="btn btn-blue">Try it</button></form>
+    <form method="dialog" style="margin-top:16px"><button class="btn btn-primary">Try it</button></form>
   </dialog>
   <script>
-    // Intro dialog from project.json (copied next to this page by check.sh); shown once per browser.
     const intro = document.getElementById("intro");
     fetch("project.json").then((r) => r.json()).then(({ intro: i }) => {
       const rows = [["The problem", i.problem], ["Evidence", i.evidence], ["What this does", i.solution], ["Try first", i.tryFirst]];
-      document.getElementById("intro-body").innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd></dd>`).join("");
+      document.getElementById("intro-body").innerHTML = rows.map(() => "<dt></dt><dd></dd>").join("");
+      document.querySelectorAll("#intro-body dt").forEach((dt, n) => (dt.textContent = rows[n][0]));
       document.querySelectorAll("#intro-body dd").forEach((dd, n) => (dd.textContent = rows[n][1]));
       if (!localStorage.getItem("introSeen")) { intro.showModal(); localStorage.setItem("introSeen", "1"); }
     }).catch(() => {});
     document.getElementById("about").onclick = () => intro.showModal();
 
+    const $ = (id) => document.getElementById(id);
+    const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    let D, view = "tracker";
+    const DEFAULT_MESSAGE = { hold: "Only first name captured; agent unable to verify identity", rejected: "CIBIL BELOW CUTOFF" };
+
+    loadData().then((data) => {
+      D = data;
+      $("bank").innerHTML = Object.keys(D.review_days).map((b) => `<option>${esc(b)}</option>`).join("");
+      $("bank").value = "Punjab National Bank";
+      $("message").innerHTML = D.mapper.cases.map((c, n) => `<option value="${n}">${esc(c.message)}</option>`).join("");
+      $("threshold").value = D.mapper.threshold;
+      $("note").textContent = `Synthetic sample of ${D.headline.applications.toLocaleString("en-IN")} applications: ` +
+        `${D.headline.over_7_days_in_review_pct}% waited more than 7 days for the bank; median ${D.headline.median_days_to_activation} days from applying to an active card.`;
+      ["bank", "days", "answer", "message", "threshold"].forEach((id) => $(id).addEventListener("input", () => { render(); track("feature_used", { control: id }); }));
+      $("answer").addEventListener("input", () => {
+        const pick = DEFAULT_MESSAGE[$("answer").value];
+        if (pick) $("message").value = D.mapper.cases.findIndex((c) => c.message === pick);
+        render();
+        track("step_done", { step: "bank_answer_" + $("answer").value });
+      });
+      for (const v of ["today", "tracker"]) $("v-" + v).onclick = () => {
+        view = v; $("v-today").setAttribute("aria-pressed", v === "today"); $("v-tracker").setAttribute("aria-pressed", v === "tracker");
+        render(); track("step_done", { step: "view_" + v });
+      };
+      render();
+    });
+
+    function mapped() {
+      const c = D.mapper.cases[$("message").value], th = +$("threshold").value;
+      const sure = c.confidence >= th;
+      return { c, th, sure, ...(sure ? D.mapper.actions[c.model] : D.mapper.fallback) };
+    }
+
+    function render() {
+      const bank = $("bank").value, day = +$("days").value, answer = $("answer").value;
+      const { p50, p90 } = D.review_days[bank];
+      $("days-out").textContent = `Day ${day}`;
+      $("th-out").textContent = (+$("threshold").value).toFixed(2);
+      $("mapper").disabled = !(answer === "hold" || answer === "rejected");
+
+      const m = mapped();
+      $("m-action").textContent = m.c.model.replaceAll("_", " ");
+      $("m-meter").value = m.c.confidence;
+      $("m-conf").textContent = m.c.confidence.toFixed(2);
+      $("m-shown").textContent = m.sure ? "The mapped action" : "Fallback line (not sure)";
+      const s = D.mapper.cases.reduce((a, c) => {
+        a[c.confidence < m.th ? "fallback" : c.model === c.expected_action ? "right" : "wrong"]++; return a;
+      }, { right: 0, fallback: 0, wrong: 0 });
+      $("th-score").textContent = `At this threshold, on ${D.mapper.cases.length} test messages: ${s.right} right, ${s.fallback} fallback, ${s.wrong} wrong.`;
+
+      $("screen").innerHTML = view === "today" ? today(answer) : tracker(bank, day, answer, p50, p90, m);
+    }
+
+    function today(answer) {
+      // Rebuilt from public reports (review quote, help centre, WhatsApp template); exact wording not observed.
+      if (answer === "approved") return `<div class="today"><p><strong>Your card is ready</strong></p><p class="muted">Make your first payment to activate it.</p></div>`;
+      if (answer === "rejected") return `<div class="today"><p><strong>Your application was not approved</strong></p><p class="muted">The bank looks at a number of factors.</p></div>`;
+      if (answer === "hold") return `<div class="today"><div class="spinner" aria-hidden="true"></div><p><strong>Your KYC is in review</strong></p>
+        <p class="muted">WhatsApp: "Your updated application details are available in the app. Please review the details and continue."</p></div>`;
+      return `<div class="today"><div class="spinner" aria-hidden="true"></div><p><strong>Your KYC is in review</strong></p><p class="muted">We'll let you know once the bank decides.</p></div>`;
+    }
+
+    function tracker(bank, day, answer, p50, p90, m) {
+      const range = `${Math.round(p50)}–${Math.round(p90)} days`;
+      const steps = ["Details submitted", "Video KYC done", `Bank review by ${bank}`, "Card issued"];
+      const now = answer === "approved" ? 3 : 2;
+      const list = `<ol class="steps">${steps.map((s, n) => `<li class="${n < now || (answer === "approved" && n === 3) ? "done" : n === now ? "now" : ""}">${esc(s)}</li>`).join("")}</ol>`;
+      let card;
+      if (answer === "approved") {
+        card = `<span class="badge done">Card issued</span><p>Make a first payment of ₹100 or more to activate your card.</p><button class="btn btn-primary">Activate card</button>`;
+      } else if (answer === "rejected") {
+        const credit = m.sure && m.c.model === "credit_decline";
+        card = `<span class="badge err">Not approved</span><p><strong>${esc(credit ? m.problem : D.mapper.fallback.problem)}</strong></p>` +
+          (credit ? `<p class="muted">This decision is the bank's. Nothing in the app can change it.</p>`
+                  : `<p class="muted">We'll check the bank's reason with you.</p><button class="btn btn-primary">Get help</button>`);
+      } else if (answer === "hold") {
+        card = m.sure && m.c.model !== "credit_decline" && m.c.model !== "other"
+          ? `<span class="badge you">Waiting on you</span><p><strong>${esc(m.problem)}</strong></p><p class="muted">Fix this and the bank picks your application up again.</p><button class="btn btn-primary">${esc(m.button)}</button>`
+          : `<span class="badge warn">On hold</span><p><strong>${esc(D.mapper.fallback.problem)}</strong></p><p class="muted">We'll find out what the bank needs from you.</p><button class="btn btn-primary">${esc(D.mapper.fallback.button)}</button>`;
+      } else if (day > p90) {
+        card = `<span class="badge warn">Taking longer than usual</span><p><strong>Day ${day} with the bank</strong></p>
+          <p class="muted">9 in 10 applications at ${esc(bank)} get an answer within ${Math.round(p90)} days.</p><button class="btn btn-primary">Get help</button>`;
+      } else {
+        card = `<span class="badge">With the bank</span><p><strong>Day ${day} of a usual ${range}</strong></p>
+          <p class="muted">Nothing to do now. We'll message you on WhatsApp when the bank answers.</p>`;
+      }
+      return list + `<div class="card">${card}</div>`;
+    }
   </script>
 </body>
 </html>
