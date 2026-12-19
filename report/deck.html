@@ -164,19 +164,18 @@
   </section>
 
   <section>
-    <h2>Try it: move the wait past the bank's usual range, or put the application on hold</h2>
+    <h2>Try it: walk one applicant through the bank's review, then flip to the numbers behind it</h2>
     <div class="cols">
-      <div style="flex:0 0 2.8in;height:4.6in;overflow:hidden;border:1px solid var(--line);border-radius:6px">
-        <img src="screens/prototype.png" alt="The prototype on a phone-width screen: the status tracker during bank review" style="width:100%;max-height:none;border:0">
+      <div>
+        <p class="sub" style="margin-bottom:8px">Customer view: day 19 at PNB, the hold becomes one fix</p>
+        <img src="screens/prototype-customer.png" alt="Customer view: the day-by-day wait on the left, and the Kiwi-style phone showing 'Your name doesn't match your PAN' with an Edit your name button">
       </div>
-      <ul>
-        <li><b>Today vs With tracker:</b> the same applicant, before and after.</li>
-        <li><b>Days since video KYC past the bank's 90th percentile:</b> the badge turns amber, "Taking longer than usual", with Get help.</li>
-        <li><b>Bank's answer: On hold:</b> the bank's message becomes one problem and one button, such as Edit your name.</li>
-        <li><b>Confidence threshold:</b> recounts right, fallback and wrong on the 40 test messages.</li>
-      </ul>
+      <div>
+        <p class="sub" style="margin-bottom:8px">Kiwi team view: the wait per bank, from the SQL</p>
+        <img src="screens/prototype-team.png" alt="Team view: 43.8% wait over 7 days, median 12 days to an active card, and bars of the share over 7 days per bank">
+      </div>
     </div>
-    <footer>Live link in the README. Inputs recompute the screen: bank, days since video KYC, the bank's answer and message, and the confidence threshold.</footer>
+    <footer>Live link in the README. Customer view: "Move to day" steps through the usual wait, the late state and a hold; "Today's app" shows the same wait now. Team view: the per-bank waits and the reason mapper's threshold.</footer>
   </section>
 
   <section>

@@ -130,15 +130,22 @@ a hold, so the applicant sees the fallback), and "Selfie does not match PAN phot
 
 ## Walkthrough
 
-1. Open the prototype. The phone shows **With tracker**: PNB, day 12, "Day 12 of a usual 9–17 days".
-2. Click **Today** to see the screen applicants get now: a spinner and "Your KYC is in review". Click
-   **With tracker** again.
-3. Drag **Days since video KYC** past 17. The badge turns amber, "Taking longer than usual", with Get help.
-   Change the bank to YES Bank: the usual range drops to 6–12 days.
-4. Set **Bank's answer so far** to **On hold**. The phone shows "Your name doesn't match your PAN" and
-   **Edit your name**. Pick other bank messages to see the mapped action and its confidence.
-5. Move the **confidence threshold**. The line under it recounts right, fallback and wrong on the 40 test
-   messages; low-confidence messages switch to the fallback line.
+The page opens on a Today/Fix flowchart and the **Customer view** (dark theme; a switch in the header turns it
+light). **Guide me** walks the same steps one tap at a time.
+
+1. The phone shows **With tracker** for a PNB applicant on day 0: "Day 0 of a usual 9–17 days". Tap
+   **Move to day** to reach day 9, still inside the usual range.
+2. Tap **Move to day 18**: past PNB's 90th percentile the badge turns amber, "Taking longer than usual", with
+   Get help. Pick **YES Bank** above to start over with its 6–12 day range.
+3. Tap **Bank answers**: the bank holds the application ("Only first name captured; agent unable to verify
+   identity", confidence 0.61). The phone shows "Your name doesn't match your PAN" and **Edit your name**.
+   Tap it, then **Bank answers** again: card issued.
+4. Tap **Today's app** and step through the same wait: a spinner and "Your KYC is in review" every day, then a
+   WhatsApp line that says to "review the details".
+5. Flip the switch to the **Kiwi team view**: 43.8% of applications wait more than 7 days, the usual range and
+   share over 7 days per bank, and the reason mapper. Pick a bank message or a threshold (0.3 to 0.8) and the
+   right, fallback and wrong counts on the 40 test messages recompute. **Check the numbers** links to the SQL
+   lines and CSV files.
 
 ## Tested with
 
@@ -178,7 +185,11 @@ message mapped to a credit decline.
 - **The prototype is styled like Kiwi's app, and labelled as a concept.** It sits in a Kiwi-style app frame
   (Kiwi's green, the Sora typeface, rounded cards, pill buttons) so a reader sees the tracker where it would
   live in the application flow. Kiwi's name appears as plain text, not their logo, and a ribbon on the screen
-  says it is a concept, not Kiwi's app, and not affiliated with Kiwi.
+  says it is a concept, not Kiwi's app, and not affiliated with Kiwi. No checked Kiwi logo file was available
+  (`app/logo.png`), so the phone's top bar shows the name as text.
+- **Customer view first, team view behind one switch.** The applicant's wait is stepped with buttons (Move to
+  day, Bank answers) instead of sliders, so the guide and a first-time visitor can follow one button at a time.
+  The bank, reason-mapper and threshold controls moved to the Kiwi team view.
 - **Tableau view not built.** The product track doesn't need it; `tableau/dashboard_spec.md` describes the
   partnerships team's stuck-applications view for later.
 

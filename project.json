@@ -27,6 +27,6 @@
     "problem": "After video KYC, Kiwi applicants see 'KYC in review' with no timeline, and some wait a month without knowing if anything is wrong.",
     "evidence": "App Store review: 'I have been waiting for the approval from last 1 month, but till date its showing your KYC is in review.' KYC friction is about 4 of 20 recent reviews.",
     "solution": "A status tracker that shows the stage, the usual wait at the applicant's bank, and for a bank hold the one thing to fix, with a safe fallback line.",
-    "tryFirst": "Switch between Today and With tracker, then drag Days since video KYC past 17 and set the bank's answer to On hold."
+    "tryFirst": "Tap Move to day until the bank holds the application, tap Edit your name in the phone, then try Today's app and flip to the Kiwi team view."
   }
 }
